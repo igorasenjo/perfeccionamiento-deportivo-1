@@ -213,7 +213,8 @@ ul.task-list li input[type="checkbox"] {
 </main> <!-- /main -->
 <!-- Scripts del libro:
      1) Muestra "Tema N ·" en el título, en el menú y en la navegación anterior/siguiente
-     2) Botón "Descargar tema en PDF" (solo en los temas numerados) -->
+     2) Nombre de la asignatura encima del título de cada tema
+     3) Botón "Descargar tema en PDF" (solo en los temas numerados) -->
 <script>
 document.addEventListener('DOMContentLoaded', function () {
 
@@ -240,9 +241,17 @@ document.addEventListener('DOMContentLoaded', function () {
     titulo.insertBefore(etiqueta, titulo.firstChild);
   }
 
-  if (!numTema) return;   // portada y referencias: sin botón de PDF
+  if (!numTema) return;   // portada y referencias: sin asignatura ni botón de PDF
 
-  /* ---------- 2. Botón "Descargar tema en PDF" ---------- */
+  /* ---------- 2. Nombre de la asignatura encima del título ---------- */
+  // Se toma del título del libro (_quarto.yml → book: title), así no hay que escribirlo en cada tema
+  var tituloLibro = document.querySelector('.sidebar-title');
+  var asignatura = document.createElement('div');
+  asignatura.className = 'asignatura-etiqueta';
+  asignatura.textContent = tituloLibro ? tituloLibro.textContent.trim() : 'Perfeccionamiento Deportivo I';
+  titulo.parentNode.insertBefore(asignatura, titulo);
+
+  /* ---------- 3. Botón "Descargar tema en PDF" ---------- */
   var nombre = titulo.querySelector('.chapter-title');
   nombre = nombre ? nombre.textContent.trim() : titulo.textContent.replace(/^Tema \d+ · /, '').trim();
 

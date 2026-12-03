@@ -201,6 +201,16 @@ blockquote {
   white-space: nowrap;
 }
 
+/* Nombre de la asignatura encima del título de cada tema */
+.asignatura-etiqueta {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.4rem;
+}
+
 /* ---------- Libro: navegación anterior / siguiente ---------- */
 .page-navigation a,
 .page-navigation .nav-page-text {
