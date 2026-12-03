@@ -196,16 +196,9 @@ blockquote {
   color: var(--ucjc-granate);
   font-weight: 700;
 }
-/* "1  Título" → "Tema 1 · Título" en el menú, el título y la navegación.
-   Así los apartados siguen numerados (1.1, 1.2…) sin escribir "Tema" en el .qmd */
-.chapter-number::before {
-  content: "Tema ";
-}
-.chapter-number::after {
-  content: " ·";
-}
-.quarto-title-banner .chapter-number {
-  color: inherit;
+/* "Tema N ·" lo escribe pdf-boton.html (más fiable que CSS) */
+.tema-etiqueta {
+  white-space: nowrap;
 }
 
 /* ---------- Libro: navegación anterior / siguiente ---------- */

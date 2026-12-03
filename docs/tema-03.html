@@ -1020,15 +1020,40 @@ d) 1-4-3-1-2.</p>
 </section>
 
 </main> <!-- /main -->
-<!-- Botón "Descargar tema en PDF": solo aparece en los temas numerados -->
+<!-- Scripts del libro:
+     1) Muestra "Tema N ·" en el título, en el menú y en la navegación anterior/siguiente
+     2) Botón "Descargar tema en PDF" (solo en los temas numerados) -->
 <script>
 document.addEventListener('DOMContentLoaded', function () {
-  var titulo = document.querySelector('#title-block-header h1.title') || document.querySelector('h1.title');
-  if (!titulo || !titulo.querySelector('.chapter-number')) return;   // portada y referencias: sin botón
 
-  var num = titulo.querySelector('.chapter-number').textContent.trim();
+  /* ---------- 1. "1" → "Tema 1 ·" ---------- */
+  var titulo = document.querySelector('#title-block-header h1.title') || document.querySelector('h1.title');
+  var numTema = null;
+
+  // Menú de la izquierda y navegación anterior/siguiente
+  document.querySelectorAll('.chapter-number').forEach(function (el) {
+    if (titulo && titulo.contains(el)) return;          // el del título se trata aparte
+    var n = el.textContent.trim();
+    if (!/^\d+$/.test(n)) return;
+    el.textContent = 'Tema ' + n + ' ·';
+  });
+
+  // Título del tema (Quarto oculta su número en la franja granate: lo ponemos nosotros)
+  var numTitulo = titulo ? titulo.querySelector('.chapter-number') : null;
+  if (numTitulo && /^\d+$/.test(numTitulo.textContent.trim())) {
+    numTema = numTitulo.textContent.trim();
+    numTitulo.style.setProperty('display', 'none', 'important');
+    var etiqueta = document.createElement('span');
+    etiqueta.className = 'tema-etiqueta';
+    etiqueta.textContent = 'Tema ' + numTema + ' · ';
+    titulo.insertBefore(etiqueta, titulo.firstChild);
+  }
+
+  if (!numTema) return;   // portada y referencias: sin botón de PDF
+
+  /* ---------- 2. Botón "Descargar tema en PDF" ---------- */
   var nombre = titulo.querySelector('.chapter-title');
-  nombre = nombre ? nombre.textContent.trim() : titulo.textContent.replace(num, '').trim();
+  nombre = nombre ? nombre.textContent.trim() : titulo.textContent.replace(/^Tema \d+ · /, '').trim();
 
   var boton = document.createElement('button');
   boton.type = 'button';
@@ -1039,7 +1064,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // El nombre del PDF sale del título de la página: "Tema 1 - Elementos tácticos del juego"
   var tituloOriginal = document.title;
-  window.addEventListener('beforeprint', function () { document.title = 'Tema ' + num + ' - ' + nombre; });
+  window.addEventListener('beforeprint', function () { document.title = 'Tema ' + numTema + ' - ' + nombre; });
   window.addEventListener('afterprint', function () { document.title = tituloOriginal; });
 });
 </script>
