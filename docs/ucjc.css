@@ -203,7 +203,7 @@ blockquote {
 
 /* Nombre de la asignatura encima del título de cada tema */
 .asignatura-etiqueta {
-  color: rgba(255, 255, 255, 0.8);
+  color: #fff !important;
   font-size: 0.85rem;
   font-weight: 600;
   text-transform: uppercase;
