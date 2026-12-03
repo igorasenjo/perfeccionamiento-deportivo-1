@@ -346,23 +346,23 @@ Responde a estas preguntas antes de consultar las soluciones. Solo hay una respu
 a\) De delante hacia atrás, empezando por los delanteros.\
 b\) De atrás hacia delante, empezando por el portero.\
 c\) Indicando cuántos jugadores hay en cada banda.\
-d\) Por el número de líneas de pase del equipo.
+d\) Lo correcto sería 4-3-3: el portero no se incluye en la nomenclatura.
 
-**2. ¿Qué caracteriza al carrilero?**
+**2. ¿Qué es un carrilero?**
 
-a\) Es un defensa libre de marca que juega por detrás de los centrales.\
-b\) Es un mediocentro que juega por delante de la defensa.\
-c\) En los sistemas de tres o cinco defensas ocupa todo el pasillo exterior: es defensa sin balón y extremo con balón.\
-d\) Es el lateral de los sistemas de cuatro defensas, con funciones solo defensivas.
+a\) Un defensa libre de marca que juega por detrás de los centrales y corrige.\
+b\) Un mediocentro que juega por delante de la defensa y da el primer pase.\
+c\) Un jugador que ocupa todo el pasillo exterior en sistemas de tres o cinco defensas.\
+d\) Un lateral de los sistemas de cuatro defensas con funciones solo defensivas.
 
 **3. ¿Qué es bascular?**
 
-a\) Desplazar las líneas hacia el lado del balón, manteniendo las distancias y dejando libre el lado débil.\
-b\) Cambiar de sistema de juego en el descanso.\
-c\) Adelantar la defensa para dejar al rival en fuera de juego.\
-d\) Presionar con todos los jugadores a la vez.
+a\) Desplazar el bloque hacia el lado del balón, manteniendo las distancias.\
+b\) Adelantar la línea defensiva para dejar al rival en fuera de juego.\
+c\) Cambiar el sistema de juego en función del marcador del partido.\
+d\) Presionar con todos los jugadores al poseedor del balón a la vez.
 
-**4. ¿Cuál de estas características es una debilidad general de un sistema?**
+**4. ¿Cuál de estas características puede ser una debilidad de un sistema?**
 
 a\) El escalonamiento de los jugadores.\
 b\) Las coberturas entre jugadores de la misma línea.\
@@ -379,8 +379,8 @@ d\) 1-4-3-1-2.
 ::: {.callout-note title="Soluciones" collapse="true"}
 
 1. **b)** Se nombra de atrás hacia delante y empezando por el portero: un portero, cuatro defensas, tres centrocampistas y tres delanteros.
-2. **c)** El carrilero recorre toda la banda en ataque y en defensa, por eso es una de las posiciones con más exigencia física.
-3. **a)** La basculación desplaza el bloque hacia el balón para crear o contrarrestar superioridades, asumiendo que el lado alejado queda libre.
+2. **c)** El carrilero ocupa toda la banda: defiende sin balón y actúa como extremo con balón. La opción a describe al líbero y la b, al pivote.
+3. **a)** Bascular es desplazar las líneas hacia el balón, asumiendo que el lado débil queda libre.
 4. **d)** Una línea de un solo jugador no cubre el ancho, se supera con facilidad y no tiene coberturas. Las otras tres opciones son fortalezas.
 5. **b)** El 1-4-3-3 tiene un pivote y dos interiores. El 1-4-2-3-1 es un 2 + 1, el rombo un 1 + 2 + 1 y el 1-4-3-1-2 un 3 + 1.
 

@@ -8,7 +8,7 @@ La táctica es la forma en que un equipo organiza su comportamiento durante el j
 
 ### El ciclo de juego
 
-El juego puede entenderse como un **ciclo** compuesto por fases dinámicas, en las que el balón está en juego, y fases estáticas, en las que el juego está detenido. Ese ciclo depende de dos criterios: **quién tiene el balón** y **en qué momento lo tiene**.
+El juego puede entenderse como un **ciclo** compuesto por fases dinámicas, en las que el balón está en juego, y fases estáticas, en las que el juego está detenido. Ese ciclo depende de dos criterios: **quién tiene el balón** y **si los equipos están organizados o en transición**.
 
 Aunque el juego se divida en partes para poder analizarlo y entrenarlo, siempre debe verse y transmitirse de forma holística. Las fases son una herramienta para ordenar el juego, no compartimentos estancos.
 
@@ -196,7 +196,7 @@ De cara al estudio de la asignatura, distinguiremos los siguientes estilos de ju
 
 ::: {.callout-important title="Imprescindible del tema"}
 
-1. **El juego es un ciclo de cuatro fases**: ataque, transición defensiva, defensa y transición ofensiva. Se definen por quién tiene el balón y en qué momento. Se separan para analizar y entrenar, pero el juego se entiende como un todo.
+1. **El juego es un ciclo de cuatro fases**: ataque, transición defensiva, defensa y transición ofensiva. Se definen por quién tiene el balón y si los equipos están organizados o en transición. Se separan para analizar y entrenar, pero el juego se entiende como un todo.
 2. **Las acciones a balón parado** son las fases estáticas del juego: una quinta fase, fuera del ciclo, que reanuda el juego tras una interrupción reglamentaria.
 3. **Los objetivos secuenciales del juego** ordenan cada fase: construir situaciones de ataque, construir situaciones de finalización y finalizar (y sus equivalentes en defensa).
 4. **El sistema de juego no es el modelo**: el sistema es la disposición inicial de los jugadores; el modelo, la forma de jugar. El sistema forma parte del modelo.
@@ -215,8 +215,8 @@ Responde a estas preguntas antes de consultar las soluciones. Solo hay una respu
 **1. ¿Qué dos criterios definen el ciclo de juego?**
 
 a\) El sistema de juego y el estilo del equipo.\
-b\) Quién tiene el balón y en qué momento lo tiene.\
-c\) La zona del campo y el marcador.\
+b\) Quién tiene el balón y si los equipos están organizados o en transición.\
+c\) La zona del campo y el marcador del partido.\
 d\) El número de jugadores por línea y la altura del bloque.
 
 **2. ¿Qué es la transición defensiva?**
@@ -233,26 +233,26 @@ b\) Construir situaciones de finalización.\
 c\) Evitar la construcción de situaciones de ataque.\
 d\) Construir situaciones de ataque, superando la primera línea defensiva rival.
 
-**4. ¿Qué criterio ayuda más a diferenciar el estilo y el modelo de juego?**
+**4. Según los apuntes, ¿qué criterio permite diferenciar mejor el estilo del modelo de juego?**
 
-a\) El nivel de generalidad.\
-b\) El número de defensas del sistema.\
-c\) El resultado de los partidos.\
-d\) La duración de la temporada.
+a\) El nivel de generalidad: el estilo es común a varios equipos y el modelo, propio de uno.\
+b\) El número de defensas: el estilo se juega con cuatro y el modelo, con tres o cinco.\
+c\) El resultado: el estilo se mide por las victorias y el modelo, por el rendimiento.\
+d\) La fase del juego: el estilo se refiere al ataque y el modelo, a la defensa.
 
 **5. ¿Cuál de estas afirmaciones es correcta?**
 
 a\) El sistema de juego y el modelo de juego son lo mismo.\
 b\) Dos equipos pueden compartir estilo y tener modelos de juego muy distintos.\
-c\) Un equipo con mucha posesión tiene siempre un estilo combinativo.\
+c\) Las fases del juego dependen del sistema que utilice cada equipo.\
 d\) El estilo de juego es exclusivo de cada equipo y no se puede compartir.
 
 ::: {.callout-note title="Soluciones" collapse="true"}
 
-1. **b)** El ciclo de juego depende de quién tiene el balón y en qué momento lo tiene.
+1. **b)** Las fases del juego se definen por la posesión del balón y por el estado de organización de los equipos.
 2. **c)** La transición defensiva es el momento en el que el equipo pierde el balón y pasa de atacar a defender.
 3. **d)** El primer objetivo en ataque es construir situaciones de ataque: superar la primera línea defensiva rival desde el saque o con la participación del portero.
-4. **a)** El estilo es general y común a varios equipos; el modelo es la concreción propia de un equipo.
-5. **b)** Un mismo estilo se concreta en modelos distintos según los jugadores y el contexto. El sistema forma parte del modelo, pero no es lo mismo, y la posesión puede deberse a que el rival cede el balón.
+4. **a)** El nivel de generalidad. Dos equipos pueden compartir estilo, pero cada uno tiene su propio modelo.
+5. **b)** Un mismo estilo se concreta en modelos distintos según los jugadores y el contexto. El sistema forma parte del modelo, pero no es lo mismo, y las fases son comunes a cualquier equipo.
 
 :::

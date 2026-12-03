@@ -187,44 +187,44 @@ Responde a estas preguntas antes de consultar las soluciones. Solo hay una respu
 **1. ¿Cómo se pueden entender las acciones a balón parado dentro del juego?**
 
 a\) Como parte de la transición ofensiva.\
-b\) Como acciones del ataque organizado.\
+b\) Como acciones en fase de ataque o defensa, según se tenga o no la posesión del balón.\
 c\) Como un tipo de jugada que solo incluye córners y penaltis.\
 d\) Como una quinta fase, externa al ciclo de las cuatro fases del juego.
 
-**2. En el Mundial de 2018, ¿qué tipo de córner tuvo la mayor proporción de goles?**
+**2. ¿Qué caracteriza al golpeo cerrado en un córner?**
 
-a\) El córner abierto.\
-b\) El córner cerrado.\
-c\) El córner en corto.\
-d\) Los tres tuvieron la misma proporción.
+a\) El balón se curva alejándose de la portería, hacia los que llegan desde fuera.\
+b\) El balón se juega en corto con un compañero cercano al banderín.\
+c\) El balón se curva hacia la portería y obliga a decidir cerca de la línea de gol.\
+d\) El balón se envía al frontal del área para buscar la segunda jugada.
 
-**3. ¿En qué consiste el marcaje mixto en la defensa de un córner?**
+**3. ¿En qué consiste el marcaje combinado en la defensa de un córner?**
 
 a\) Cada defensor sigue a un atacante concreto durante toda la acción.\
-b\) Unos jugadores defienden en zona y otros al hombre, con el reparto decidido de antemano.\
-c\) Los jugadores defienden en zona hasta que un atacante entra en su zona; entonces pasan a marcarlo al hombre.\
-d\) Todos los defensores forman una línea para dejar al rival en fuera de juego.
+b\) Unos defensores protegen zonas y otros marcan al hombre, con un reparto previo.\
+c\) Cada defensor pasa de zona a hombre cuando un atacante entra en su zona.\
+d\) Cada defensor protege un espacio y ataca el balón que llega a él.
 
-**4. ¿Cuál es la diferencia clave entre una falta lateral jugada al área y un córner?**
+**4. En una falta lateral, ¿cuál es el principal riesgo de defender con la línea alta?**
 
-a\) En la falta lateral sí hay fuera de juego.\
-b\) En la falta lateral no se puede centrar al área.\
-c\) En la falta lateral la barrera es obligatoria.\
-d\) La falta lateral solo puede ser directa.
+a\) Un balón a la espalda de la línea, con los atacantes corriendo hacia la portería.\
+b\) Que los rematadores lleguen con carrera y muy cerca de la portería.\
+c\) Que no se pueda aplicar el fuera de juego a los atacantes rivales.\
+d\) Que el portero tenga que colocarse sobre la línea de gol.
 
-**5. ¿Cómo se trata habitualmente el saque de puerta?**
+**5. ¿Cómo se trata habitualmente el saque de puerta en estos apuntes?**
 
-a\) Como la ABP más peligrosa en ataque.\
-b\) Como una acción que no reanuda el juego.\
-c\) Igual que el saque de centro.\
-d\) Dentro de las fases de ataque y defensa: es el inicio de la salida de balón para un equipo y de la presión para el otro.
+a\) Como una ABP más, con su propio procedimiento de actuación.\
+b\) Como una acción que no reanuda el juego y, por tanto, no es ABP.\
+c\) Como una variante del saque de centro, con los mismos roles.\
+d\) Dentro de las fases de ataque y defensa: salida de balón y presión.
 
 ::: {.callout-note title="Soluciones" collapse="true"}
 
 1. **d)** Las ABP reanudan el juego tras una interrupción reglamentaria y forman una fase estática, fuera del ciclo de las cuatro fases dinámicas.
-2. **b)** El córner cerrado fue el de mayor proporción de goles (4,6 %), por delante del corto (3,3 %) y del abierto (3,1 %), aunque el abierto fue el más frecuente.
-3. **c)** En el mixto, cada jugador pasa de zona a hombre según lo que ocurre en su zona. La opción b describe el marcaje combinado.
-4. **a)** La falta lateral se juega como un centro al área, parecido a un córner, pero en ella sí existe el fuera de juego.
-5. **d)** Aunque en sentido estricto es una ABP, el saque de puerta se estudia dentro de la salida de balón y de la presión.
+2. **c)** En el golpeo cerrado, el balón se cierra hacia la portería. La opción a describe el golpeo abierto y la b, el córner en corto.
+3. **b)** El combinado es una idea de conjunto decidida de antemano. La opción c describe el marcaje mixto; la a, el marcaje al hombre, y la d, el zonal.
+4. **a)** La línea alta permite el fuera de juego, pero deja espacio a su espalda. La opción b es el riesgo de la línea baja.
+5. **d)** Aunque en sentido estricto es una ABP, el saque de puerta se estudia como inicio de la salida de balón de un equipo y de la presión del otro.
 
 :::
