@@ -1,4 +1,4 @@
-# Tema 3 · Sistemas de juego {#sec-tema3 .unnumbered}
+# Sistemas de juego {#sec-tema3}
 
 ## ¿Qué es un sistema de juego?
 

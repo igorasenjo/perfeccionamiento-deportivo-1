@@ -1,4 +1,4 @@
-# Tema 2 · Principios y subprincipios de juego {#sec-tema2 .unnumbered}
+# Principios y subprincipios de juego {#sec-tema2}
 
 ## Del estilo al modelo de juego
 

@@ -1,4 +1,4 @@
-# Tema 4 · Acciones a balón parado (ABP) {#sec-tema4 .unnumbered}
+# Acciones a balón parado (ABP) {#sec-tema4}
 
 ## Introducción
 
