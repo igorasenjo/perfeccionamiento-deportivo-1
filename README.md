@@ -1,31 +1,29 @@
-# Perfeccionamiento Deportivo I (Fútbol) — Apuntes
+# Perfeccionamiento Deportivo I · Fútbol
 
-Libro de apuntes en Quarto, publicado con GitHub Pages.
+Apuntes de la asignatura **Perfeccionamiento Deportivo I**, aplicada al fútbol, de la Universidad Camilo José Cela (UCJC).
 
-## Antes del primer render
+**📖 Leer los apuntes:** https://TU-USUARIO.github.io/perfeccionamiento-deportivo-1/
 
-Copia en esta carpeta:
+## Contenidos
 
-- `images/` → todas las imágenes de los temas (`.png` y `.svg`).
-- `_ficha.qmd` → la ficha de la asignatura (se muestra en la portada).
-- `referencias.bib` → la bibliografía.
+| Tema | Título |
+|:----:|:-------|
+| 1 | Elementos tácticos del juego |
+| 2 | Principios y subprincipios de juego |
+| 3 | Sistemas de juego |
+| … | … |
 
-## Generar el libro
+## Cómo usar los apuntes
 
-```bash
-quarto render
-```
+- Usa el menú de la izquierda para moverte entre temas y el buscador para encontrar cualquier concepto en todo el temario.
+- Cada tema tiene un botón **Descargar tema en PDF** debajo del título. En la ventana que se abre, elige *Guardar como PDF*.
+- Los recuadros **Para la reflexión** y **Actividad** se trabajan en clase.
 
-El libro se genera en `docs/`. Para verlo en local con recarga automática: `quarto preview`.
+## Autor
 
-## Publicar en GitHub Pages
+**Igor Asenjo Canto**, profesor de la asignatura.
+Universidad Camilo José Cela.
 
-1. Sube el repositorio a GitHub, incluida la carpeta `docs/`.
-2. En **Settings → Pages**, en *Source* elige **Deploy from a branch**, rama `main` y carpeta `/docs`.
-3. Cada vez que cambies algo: `quarto render`, y después commit y push.
+## Licencia
 
-## Añadir un tema nuevo
-
-1. Crea `tema-04.qmd` empezando con `# Título del tema {#sec-tema4}`.
-2. Añádelo en `_quarto.yml`, dentro de `chapters:`.
-3. Dentro del tema usa `##` para los apartados y `###` para los subapartados.
+© 2026 Igor Asenjo Canto. Todos los derechos reservados.
