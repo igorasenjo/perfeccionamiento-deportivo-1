@@ -179,3 +179,52 @@ Las faltas indirectas exigen que el balón toque a otro jugador antes de entrar 
 9. **Saques de banda y de centro**: sirven sobre todo para conservar la posesión, aunque también admiten jugadas ensayadas (saque largo al área, balón largo para presionar arriba).
 
 :::
+
+## Autoevaluación {.unnumbered}
+
+Responde a estas preguntas antes de consultar las soluciones. Solo hay una respuesta correcta en cada una.
+
+**1. ¿Cómo se pueden entender las acciones a balón parado dentro del juego?**
+
+a\) Como parte de la transición ofensiva.\
+b\) Como acciones del ataque organizado.\
+c\) Como un tipo de jugada que solo incluye córners y penaltis.\
+d\) Como una quinta fase, externa al ciclo de las cuatro fases del juego.
+
+**2. En el Mundial de 2018, ¿qué tipo de córner tuvo la mayor proporción de goles?**
+
+a\) El córner abierto.\
+b\) El córner cerrado.\
+c\) El córner en corto.\
+d\) Los tres tuvieron la misma proporción.
+
+**3. ¿En qué consiste el marcaje mixto en la defensa de un córner?**
+
+a\) Cada defensor sigue a un atacante concreto durante toda la acción.\
+b\) Unos jugadores defienden en zona y otros al hombre, con el reparto decidido de antemano.\
+c\) Los jugadores defienden en zona hasta que un atacante entra en su zona; entonces pasan a marcarlo al hombre.\
+d\) Todos los defensores forman una línea para dejar al rival en fuera de juego.
+
+**4. ¿Cuál es la diferencia clave entre una falta lateral jugada al área y un córner?**
+
+a\) En la falta lateral sí hay fuera de juego.\
+b\) En la falta lateral no se puede centrar al área.\
+c\) En la falta lateral la barrera es obligatoria.\
+d\) La falta lateral solo puede ser directa.
+
+**5. ¿Cómo se trata habitualmente el saque de puerta?**
+
+a\) Como la ABP más peligrosa en ataque.\
+b\) Como una acción que no reanuda el juego.\
+c\) Igual que el saque de centro.\
+d\) Dentro de las fases de ataque y defensa: es el inicio de la salida de balón para un equipo y de la presión para el otro.
+
+::: {.callout-note title="Soluciones" collapse="true"}
+
+1. **d)** Las ABP reanudan el juego tras una interrupción reglamentaria y forman una fase estática, fuera del ciclo de las cuatro fases dinámicas.
+2. **b)** El córner cerrado fue el de mayor proporción de goles (4,6 %), por delante del corto (3,3 %) y del abierto (3,1 %), aunque el abierto fue el más frecuente.
+3. **c)** En el mixto, cada jugador pasa de zona a hombre según lo que ocurre en su zona. La opción b describe el marcaje combinado.
+4. **a)** La falta lateral se juega como un centro al área, parecido a un córner, pero en ella sí existe el fuera de juego.
+5. **d)** Aunque en sentido estricto es una ABP, el saque de puerta se estudia dentro de la salida de balón y de la presión.
+
+:::

@@ -207,3 +207,52 @@ De cara al estudio de la asignatura, distinguiremos los siguientes estilos de ju
 9. **Estilos que usaremos en la asignatura**: en ataque, directo, combinativo y contraataque; en defensa, presión en bloque alto, contención en bloque medio, defensa en bloque bajo y presión tras pérdida.
 
 :::
+
+## Autoevaluación {.unnumbered}
+
+Responde a estas preguntas antes de consultar las soluciones. Solo hay una respuesta correcta en cada una.
+
+**1. ¿Qué dos criterios definen el ciclo de juego?**
+
+a\) El sistema de juego y el estilo del equipo.\
+b\) Quién tiene el balón y en qué momento lo tiene.\
+c\) La zona del campo y el marcador.\
+d\) El número de jugadores por línea y la altura del bloque.
+
+**2. ¿Qué es la transición defensiva?**
+
+a\) El momento en el que el equipo recupera el balón.\
+b\) La fase en la que el equipo ataca con el rival organizado.\
+c\) El momento en el que el equipo pierde la posesión del balón.\
+d\) Una acción a balón parado en contra.
+
+**3. ¿Cuál es el primer objetivo secuencial del juego en ataque?**
+
+a\) Finalizar en situaciones favorables.\
+b\) Construir situaciones de finalización.\
+c\) Evitar la construcción de situaciones de ataque.\
+d\) Construir situaciones de ataque, superando la primera línea defensiva rival.
+
+**4. ¿Qué criterio ayuda más a diferenciar el estilo y el modelo de juego?**
+
+a\) El nivel de generalidad.\
+b\) El número de defensas del sistema.\
+c\) El resultado de los partidos.\
+d\) La duración de la temporada.
+
+**5. ¿Cuál de estas afirmaciones es correcta?**
+
+a\) El sistema de juego y el modelo de juego son lo mismo.\
+b\) Dos equipos pueden compartir estilo y tener modelos de juego muy distintos.\
+c\) Un equipo con mucha posesión tiene siempre un estilo combinativo.\
+d\) El estilo de juego es exclusivo de cada equipo y no se puede compartir.
+
+::: {.callout-note title="Soluciones" collapse="true"}
+
+1. **b)** El ciclo de juego depende de quién tiene el balón y en qué momento lo tiene.
+2. **c)** La transición defensiva es el momento en el que el equipo pierde el balón y pasa de atacar a defender.
+3. **d)** El primer objetivo en ataque es construir situaciones de ataque: superar la primera línea defensiva rival desde el saque o con la participación del portero.
+4. **a)** El estilo es general y común a varios equipos; el modelo es la concreción propia de un equipo.
+5. **b)** Un mismo estilo se concreta en modelos distintos según los jugadores y el contexto. El sistema forma parte del modelo, pero no es lo mismo, y la posesión puede deberse a que el rival cede el balón.
+
+:::

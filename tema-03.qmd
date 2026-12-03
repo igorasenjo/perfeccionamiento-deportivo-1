@@ -336,3 +336,52 @@ Identifica en la @fig-enfrentamiento dónde hay superioridad, igualdad o inferio
 10. **Al enfrentar dos sistemas** hay que leer, zona a zona, dónde hay superioridad, igualdad o inferioridad. Ningún sistema gana por sí mismo: la ventaja aparece si el equipo aprovecha sus superioridades y protege sus inferioridades.
 
 :::
+
+## Autoevaluación {.unnumbered}
+
+Responde a estas preguntas antes de consultar las soluciones. Solo hay una respuesta correcta en cada una.
+
+**1. ¿Cómo se nombra un sistema de juego como el 1-4-3-3?**
+
+a\) De delante hacia atrás, empezando por los delanteros.\
+b\) De atrás hacia delante, empezando por el portero.\
+c\) Indicando cuántos jugadores hay en cada banda.\
+d\) Por el número de líneas de pase del equipo.
+
+**2. ¿Qué caracteriza al carrilero?**
+
+a\) Es un defensa libre de marca que juega por detrás de los centrales.\
+b\) Es un mediocentro que juega por delante de la defensa.\
+c\) En los sistemas de tres o cinco defensas ocupa todo el pasillo exterior: es defensa sin balón y extremo con balón.\
+d\) Es el lateral de los sistemas de cuatro defensas, con funciones solo defensivas.
+
+**3. ¿Qué es bascular?**
+
+a\) Desplazar las líneas hacia el lado del balón, manteniendo las distancias y dejando libre el lado débil.\
+b\) Cambiar de sistema de juego en el descanso.\
+c\) Adelantar la defensa para dejar al rival en fuera de juego.\
+d\) Presionar con todos los jugadores a la vez.
+
+**4. ¿Cuál de estas características es una debilidad general de un sistema?**
+
+a\) El escalonamiento de los jugadores.\
+b\) Las coberturas entre jugadores de la misma línea.\
+c\) La superioridad numérica en el centro.\
+d\) Las líneas de un solo jugador.
+
+**5. ¿Qué sistema tiene una estructura del centro del campo de 1 + 2 (pivote y dos interiores)?**
+
+a\) 1-4-2-3-1.\
+b\) 1-4-3-3.\
+c\) 1-4-4-2 en rombo.\
+d\) 1-4-3-1-2.
+
+::: {.callout-note title="Soluciones" collapse="true"}
+
+1. **b)** Se nombra de atrás hacia delante y empezando por el portero: un portero, cuatro defensas, tres centrocampistas y tres delanteros.
+2. **c)** El carrilero recorre toda la banda en ataque y en defensa, por eso es una de las posiciones con más exigencia física.
+3. **a)** La basculación desplaza el bloque hacia el balón para crear o contrarrestar superioridades, asumiendo que el lado alejado queda libre.
+4. **d)** Una línea de un solo jugador no cubre el ancho, se supera con facilidad y no tiene coberturas. Las otras tres opciones son fortalezas.
+5. **b)** El 1-4-3-3 tiene un pivote y dos interiores. El 1-4-2-3-1 es un 2 + 1, el rombo un 1 + 2 + 1 y el 1-4-3-1-2 un 3 + 1.
+
+:::
