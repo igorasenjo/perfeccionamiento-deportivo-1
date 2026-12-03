@@ -187,7 +187,7 @@ Responde a estas preguntas antes de consultar las soluciones. Solo hay una respu
 **1. ¿Cómo se pueden entender las acciones a balón parado dentro del juego?**
 
 a\) Como parte de la transición ofensiva.\
-b\) Como acciones en fase de ataque o defensa, según se tenga o no la posesión del balón.\
+b\) Como parte de las fases de ataque o defensa, según se tenga o no la posesión del balón.\
 c\) Como un tipo de jugada que solo incluye córners y penaltis.\
 d\) Como una quinta fase, externa al ciclo de las cuatro fases del juego.
 
