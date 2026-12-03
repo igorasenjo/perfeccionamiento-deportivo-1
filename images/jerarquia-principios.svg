@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 320" width="940" height="320" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah2" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#851F46"/></marker></defs>
+<path d="M80 20 H800 L710 108 H170 Z" fill="#5E1531"/>
+<text x="440.0" y="62" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle" >PRINCIPIO</text>
+<text x="440.0" y="90" font-size="17" fill="#F4E8ED" font-weight="normal" text-anchor="middle" >Equipo</text>
+<path d="M170 120 H710 L620 208 H260 Z" fill="#851F46"/>
+<text x="440.0" y="162" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle" >SUBPRINCIPIO</text>
+<text x="440.0" y="190" font-size="17" fill="#F4E8ED" font-weight="normal" text-anchor="middle" >Sectores y grupos de jugadores</text>
+<path d="M260 220 H620 L530 308 H350 Z" fill="#B5577A"/>
+<text x="440.0" y="262" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle" >SUB-SUBPRINCIPIO</text>
+<text x="440.0" y="290" font-size="17" fill="#fff" font-weight="normal" text-anchor="middle" >Jugador</text>
+<line x1="880" y1="30" x2="880" y2="290" stroke="#851F46" stroke-width="3" marker-end="url(#ah2)"/>
+<text x="905" y="150" font-size="18" fill="#851F46" font-weight="bold" text-anchor="middle" transform="rotate(90 905 150)">Más concreto</text>
+<text x="855" y="150" font-size="18" fill="#4D4D4D" font-weight="normal" text-anchor="middle" transform="rotate(90 855 150)">Menor escala</text>
+</svg>

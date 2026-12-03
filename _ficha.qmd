@@ -1,0 +1,29 @@
+::: {.ficha-asignatura}
+
+![](images/ucjc-logo.svg){fig-alt="Logo UCJC"}
+
+[Datos de la asignatura]{.ficha-titulo}
+
+Asignatura
+: Perfeccionamiento Deportivo I (Fútbol)
+
+Titulación
+: Grado en Ciencias de la Actividad Física y del Deporte
+
+Universidad
+: Universidad Camilo José Cela
+
+Curso académico
+: 2026/2027
+
+Curso / semestre
+: Tercero / 1er semestre
+
+Profesor
+: Igor Asenjo Canto
+
+Contacto
+: [igor.asenjo@ucjc.edu](mailto:igor.asenjo@ucjc.edu)
+
+
+:::

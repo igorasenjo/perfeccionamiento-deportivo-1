@@ -1,0 +1,181 @@
+# Acciones a balón parado (ABP) {#sec-tema4}
+
+## Introducción
+
+Las **acciones a balón parado (ABP)** son el conjunto de acciones que reanudan el juego después de una interrupción reglamentaria. Pueden entenderse como una quinta fase del juego, externa al ciclo de las cuatro fases principales vistas en el @sec-tema1.
+
+Su peso en el juego es cada vez mayor: las ABP ofensivas aparecen con más frecuencia como elemento desequilibrante y pueden decidir el resultado entre equipos de nivel similar. Por eso deben formar parte de la organización táctica del equipo, definiendo para cada una:
+
+- **El tipo**: ofensiva o defensiva.
+- **El procedimiento de actuación**: los comportamientos fundamentales que hay que aplicar.
+- **Los protagonistas**: ejecutores, rematadores, defensores, etc.
+
+Dentro de esta fase encontramos las faltas directas e indirectas, los córners, los saques de banda y el saque de centro.
+
+## Importancia de las ABP en el resultado
+
+### ¿Cuántos goles llegan a balón parado?
+
+En las competiciones de liga, las ABP suelen suponer entre una cuarta y una tercera parte de los goles. La literatura científica sitúa la cifra habitual en torno al 30 %.
+
+En los torneos de selecciones la proporción varía mucho de una edición a otra:
+
+| Torneo | Goles a balón parado |
+|:-------|:--------------------:|
+| EURO 2012 | 27,6 % |
+| Mundial 2018 | 39,1 % |
+| Mundial 2018 | 38,5 % |
+| Mundial 2022 | 24,4 % |
+
+: Porcentaje de goles a balón parado en torneos de selecciones. Fuentes: EURO 2012, Mitrotasios y Armatas (2014), citado en @kubayi2020; Mundial 2018, 39,1 % según @kubayi2020 y 38,5 % según @degrenne2024; Mundial 2022, @degrenne2024. {#tbl-goles-abp}
+
+El **Mundial de 2018** fue excepcional. Según el análisis de FIFA, 15 de los 32 equipos marcaron al menos la mitad de sus goles a balón parado, y en los cuartos de final 5 de los 11 goles llegaron así. En el Mundial de 2022, en cambio, la proporción bajó a niveles similares a los de las ligas, con un aumento de los goles en juego, sobre todo en ataque posicional.
+
+::: {.callout-note title="Cuidado al comparar cifras"}
+Los porcentajes cambian según qué se considere ABP: si se incluyen o no los penaltis, los saques de banda o los goles que llegan en la segunda acción tras el balón parado. Por eso el mismo torneo puede aparecer con cifras distintas según la fuente.
+:::
+
+
+## Tipos de ABP
+
+| ABP | Cuándo se produce | Uso táctico habitual |
+|:----|:------------------|:---------------------|
+| **Córner** | El balón sale por la línea de fondo tras tocar en último lugar a un defensor. | Centro al área o córner en corto. |
+| **Falta directa** | Infracción que permite marcar directamente. | Tiro a portería o centro al área, según la posición. |
+| **Falta indirecta** | Infracción en la que el balón tiene que tocar a otro jugador antes de entrar. | Jugada combinada; puede darse incluso dentro del área. |
+| **Saque de banda** | El balón sale por la línea de banda. | Conservar la posesión o, en campo rival, saque largo al área. |
+| **Saque de centro** | Al inicio de cada parte y tras un gol. | Conservar la posesión o jugada ensayada para ganar metros. |
+
+: Tipos de acciones a balón parado. {#tbl-tipos}
+
+::: {.callout-note title="¿Y el saque de puerta?"}
+Aunque reglamentariamente también reanuda el juego, el **saque de puerta** se suele estudiar dentro de otras fases: es el punto de partida de la **salida de balón** en ataque organizado, y su defensa forma parte de la **presión** del equipo rival. Por eso no lo tratamos como una ABP en sentido estricto.
+
+El **penalti** es también una ABP, pero por sus características propias (duelo entre lanzador y portero) no se desarrolla en este tema.
+:::
+
+## Córners
+
+![Zonas de envío y tipos de golpeo en un córner.](images/zonas-corner.svg){#fig-zonas-corner fig-align="center"}
+
+### Comportamientos ofensivos
+
+#### El perfil del lanzador
+
+El tipo de golpeo depende de la pierna del lanzador y del lado desde el que se saca:
+
+- **Golpeo cerrado** (*inswing*): el balón se curva hacia la portería. Es más peligroso porque obliga al portero y a los defensores a decidir muy cerca de la línea de gol.
+- **Golpeo abierto** (*outswing*): el balón se curva alejándose de la portería, hacia los rematadores que llegan desde fuera. Facilita el remate con carrera, pero aleja la acción del portero.
+- **Córner en corto**: se juega con un compañero cercano para cambiar el ángulo del centro, atraer defensores o atacar con superioridad.
+
+Como ejemplo, en el Mundial de 2018, los córners abiertos fueron los más frecuentes (43,3 %), seguidos de los cerrados (36,2 %) y los cortos (20,5 %). Sin embargo, la mayor proporción de goles llegó tras córners cerrados (4,6 %), por delante de los cortos (3,3 %) y los abiertos (3,1 %).
+
+#### Zonas de envío
+
+Las zonas habituales de envío son el **primer palo**, el **segundo palo**, el **punto de penalti** y el **frontal del área** (para un remate o una segunda jugada).
+
+#### Roles y jugadas ensayadas
+
+En un córner ofensivo cada jugador tiene una función:
+
+- **Lanzador**: elige el tipo de golpeo y la zona.
+- **Rematadores**: atacan las zonas de envío.
+- **Bloqueadores**: dificultan el recorrido de los marcadores, sin llegar a cometer falta.
+- **Jugador sobre el portero**: reduce su espacio para salir.
+- **Jugadores de rechace**: en la frontal, para la segunda jugada.
+- **Jugadores de equilibrio**: se quedan atrás para proteger ante una transición ofensiva rival.
+
+Dos recursos habituales de las jugadas ensayadas son:
+
+- **Aclarados**: uno o varios jugadores arrastran a sus marcadores fuera de una zona para que un compañero la ataque.
+- **Bloqueos**: un atacante se interpone en la trayectoria del marcador del rematador para que este llegue solo al balón. El límite es el reglamento: si hay contacto que impide el movimiento del rival, es falta.
+
+### Comportamientos defensivos
+
+#### Tipos de marcaje
+
+![Tipos de marcaje en la defensa del córner.](images/marcajes-corner.svg){#fig-marcajes fig-align="center"}
+
+| Marcaje | Cómo funciona | Ventajas | Inconvenientes |
+|:--------|:--------------|:---------|:---------------|
+| **Al hombre** | Cada defensor sigue a un atacante concreto. | Responsabilidades claras. Fácil de organizar. | Vulnerable a bloqueos y aclarados. Si un defensor pierde su marca, el atacante queda libre. |
+| **Zonal** | Cada defensor protege un espacio y ataca el balón que llega a su zona. | No le afectan los bloqueos. Los defensores atacan el balón de frente. | Los atacantes llegan con carrera. Puede haber espacios entre zonas. |
+| **Mixto** | Los jugadores mantienen un marcaje zonal hasta que un atacante entra en su zona; entonces pasan a marcarlo al hombre. | Parte de una estructura ordenada y no deja libre al atacante que llega. | Cada defensor decide cuándo pasar de zona a hombre. Si dos defensores dudan, el atacante queda libre. |
+| **Combinado** | Es una idea de conjunto: unos jugadores defienden en zona (normalmente el área pequeña y el primer palo) y otros marcan al hombre a los mejores rematadores. | Combina las ventajas de los dos primeros. Es el sistema más habitual. | Exige mucha coordinación entre zonales y marcadores. |
+
+: Tipos de marcaje en la defensa del córner. {#tbl-marcajes}
+
+::: {.callout-note title="Mixto y combinado: cuidado con la terminología"}
+La diferencia está en **cuándo y cómo** se decide el tipo de marcaje. En el **mixto**, cada jugador pasa de zona a hombre según lo que ocurre en su zona. En el **combinado**, el reparto está decidido de antemano: unos jugadores son zonales y otros marcan al hombre durante toda la acción.
+
+En los estudios en inglés, el marcaje **combinado** aparece como *mixed* o *hybrid*.
+:::
+
+
+#### Defensa del córner en corto
+
+Cuando el córner se juega en corto, el atacante busca una **superioridad numérica** cerca del banderín o un mejor ángulo de centro. La defensa debe:
+
+- **Igualar o superar en número** a los jugadores que se ofrecen en corto, saliendo con uno o dos defensores. Hay que contar con que el lanzador del córner se suma a la jugada y genera superioridad si no se iguala.
+- **Impedir el centro cómodo**: orientar al poseedor hacia la línea de fondo.
+- **Reajustar la línea defensiva**: tras el pase en corto, el foco de atención de los defensores en el área se divide entre los posibles rematadores y la acción indirecta que está ocurriendo en banda. Es importante la concentración y la continuidad defensiva hasta el final de la acción.
+
+### Situaciones de contraataque
+
+El córner también se juega pensando en lo que ocurre después.
+
+- **Jugadores descolgados (en defensa)**: dejar uno o dos jugadores arriba obliga al rival a mantener a varios defensores atrás. El atacante tendrá menos rematadores y el defensor, una salida rápida tras recuperar.
+- **Equilibrio (en ataque)**: el equipo que lanza el córner debe dejar suficientes jugadores atrás para controlar a esos descolgados, normalmente con uno más que ellos.
+
+::: {.callout-tip title="Una decisión de riesgo y beneficio"}
+Cada jugador que se queda arriba es un defensor menos en el área. Cada jugador que se queda atrás es un rematador menos en el córner. El equilibrio depende del marcador, del momento del partido y de la amenaza del rival en la contra.
+:::
+
+## Faltas
+
+![Situación de la falta: carril central y carriles laterales.](images/faltas-zonas.svg){#fig-faltas fig-align="center" width="60%"}
+
+### Situación de la falta
+
+La zona del campo donde se produce la falta determina qué se puede hacer con ella:
+
+- **Carril central**: cerca del área, la falta permite el **tiro directo** y obliga al defensor a colocar **barrera**. Cuanto más centradas y cercanas, más jugadores se suelen colocar en la barrera.
+- **Carril lateral**: el tiro directo es poco probable y la falta se juega como un **centro al área**, con situaciones parecidas a las de un córner. La diferencia clave es que aquí **sí hay fuera de juego**. 
+
+En ambos casos se pueden realizar acciones ensayadas, tanto con centro al área como con saque en corto.
+
+### Altura de la línea defensiva
+
+En las faltas laterales y frontales lejanas, el defensor tiene que decidir a qué altura coloca su línea:
+
+- **Línea alta** (alejada de la portería): deja más espacio entre la línea y el portero, pero obliga a los atacantes a partir lejos y permite dejarlos en fuera de juego. El riesgo es el balón a la espalda de la línea con los atacantes corriendo hacia la portería.
+- **Línea baja** (cerca del área pequeña): reduce el espacio a la espalda y la distancia del portero, pero los rematadores llegan con carrera y más cerca de la portería.
+
+### Defensa zonal o al hombre
+
+Igual que en los córners, en las faltas laterales se puede defender **en zona**, **al hombre**, de forma **mixta** o **combinada**. Con línea alta suele predominar la defensa en línea (zonal), que facilita el fuera de juego. Con línea baja es más frecuente el marcaje individual de los mejores rematadores. Aun así, las situaciones de marcaje al hombre en centros de falta son realmente difíciles para el defensor, debido a la cantidad de jugadores y posibilidades de bloqueo, ya sea intencional o no. Una solución intermedia es la defensa mixta, muy habitual en este tipo de acciones.
+
+### Faltas indirectas
+
+Las faltas indirectas exigen que el balón toque a otro jugador antes de entrar en la portería. Pueden darse en cualquier zona del campo, **incluso dentro del área**, donde obligan a colocar la barrera sobre la propia línea de gol.
+
+## Saques de banda y saque de centro
+
+- **Saque de banda**: es la ABP más frecuente. En campo propio y en el medio se usa sobre todo para **conservar la posesión**, por lo que conviene tener movimientos automatizados para ofrecer apoyos. En campo rival, el **saque largo** al área funciona casi como un córner, siempre que el lanzador tenga fuerza suficiente para hacer ese envío.
+- **Saque de centro**: se puede usar para conservar la posesión o como jugada ensayada (por ejemplo, un balón largo a una banda para presionar arriba de inmediato).
+
+## Lo que tienes que saber {.unnumbered}
+
+::: {.callout-important title="Imprescindible del tema"}
+
+1. **Las ABP reanudan el juego** tras una interrupción reglamentaria y forman una quinta fase, fuera del ciclo de juego. Para cada una hay que definir el tipo, el procedimiento de actuación y los protagonistas.
+2. **Su peso en el resultado es grande**: en las ligas suponen entre una cuarta y una tercera parte de los goles. En los torneos de selecciones la cifra varía según la edición, pero en partidos cerrados un gol a balón parado puede decidir.
+3. **Tipos**: córner, falta directa, falta indirecta, saque de banda y saque de centro. El saque de puerta se estudia dentro de las fases de ataque y defensa, y el penalti tiene entidad propia.
+4. **Córner en ataque**: golpeo cerrado, abierto o en corto; zonas de envío (primer palo, segundo palo, punto de penalti y frontal); roles de cada jugador; aclarados y bloqueos.
+5. **Córner en defensa**: marcaje al hombre, zonal, mixto (de zona a hombre cuando el atacante entra en la zona) y combinado (unos en zona y otros al hombre). El combinado es el más habitual.
+6. **El córner en corto** obliga a igualar en número cerca del banderín, impedir el centro cómodo y mantener la concentración en el área.
+7. **El córner no acaba en el remate**: dejar jugadores descolgados o mantener jugadores de equilibrio es una decisión de riesgo y beneficio.
+8. **Faltas**: en el carril central, tiro directo y barrera; en el carril lateral, centro al área con fuera de juego. El defensor decide la altura de su línea y el tipo de marcaje. Las faltas indirectas pueden darse incluso dentro del área.
+9. **Saques de banda y de centro**: sirven sobre todo para conservar la posesión, aunque también admiten jugadas ensayadas (saque largo al área, balón largo para presionar arriba).
+
+:::

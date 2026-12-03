@@ -1,0 +1,20 @@
+# Presentación {.unnumbered}
+
+{{< include _ficha.qmd >}}
+
+Estos apuntes recogen los contenidos de la asignatura **Perfeccionamiento Deportivo I**, aplicada al fútbol, de la Universidad Camilo José Cela (UCJC).
+
+## Contenidos
+
+| Tema | Contenido |
+|:-----|:----------|
+| @sec-tema1 | Elementos tácticos del juego: fases del juego, estilo y modelo de juego. |
+| @sec-tema2 | Principios y subprincipios de juego. |
+| @sec-tema3 | Sistemas de juego. |
+| @sec-tema4 | Acciones a balón parado (ABP). |
+
+## Cómo usar estos apuntes
+
+- Usa el menú de la izquierda para moverte entre temas y el índice de la derecha para moverte dentro de cada tema.
+- El buscador (arriba a la izquierda) busca en todos los temas a la vez.
+

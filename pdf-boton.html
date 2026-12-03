@@ -1,0 +1,23 @@
+<!-- Botón "Descargar tema en PDF": solo aparece en los temas numerados -->
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var titulo = document.querySelector('#title-block-header h1.title') || document.querySelector('h1.title');
+  if (!titulo || !titulo.querySelector('.chapter-number')) return;   // portada y referencias: sin botón
+
+  var num = titulo.querySelector('.chapter-number').textContent.trim();
+  var nombre = titulo.querySelector('.chapter-title');
+  nombre = nombre ? nombre.textContent.trim() : titulo.textContent.replace(num, '').trim();
+
+  var boton = document.createElement('button');
+  boton.type = 'button';
+  boton.className = 'boton-pdf';
+  boton.innerHTML = '<i class="bi bi-file-earmark-pdf"></i> Descargar tema en PDF';
+  boton.addEventListener('click', function () { window.print(); });
+  titulo.insertAdjacentElement('afterend', boton);
+
+  // El nombre del PDF sale del título de la página: "Tema 1 - Elementos tácticos del juego"
+  var tituloOriginal = document.title;
+  window.addEventListener('beforeprint', function () { document.title = 'Tema ' + num + ' - ' + nombre; });
+  window.addEventListener('afterprint', function () { document.title = tituloOriginal; });
+});
+</script>

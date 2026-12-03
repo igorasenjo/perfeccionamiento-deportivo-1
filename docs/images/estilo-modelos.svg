@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" width="1000" height="410" font-family="Helvetica, Arial, sans-serif">
+<rect x="230" y="15" width="540" height="72" rx="14" fill="#851F46"/>
+<text x="500" y="50" font-size="28" fill="#fff" font-weight="bold" text-anchor="middle" >ESTILO COMBINATIVO</text>
+<text x="500" y="74" font-size="15" fill="#F4E8ED" font-weight="normal" text-anchor="middle" >Inicio desde atrás · control del balón · pase corto</text>
+<path d="M500 87 V120 H180 V160" fill="none" stroke="#851F46" stroke-width="2.5"/>
+<circle cx="180" cy="160" r="5" fill="#851F46"/>
+<rect x="35" y="165" width="290" height="190" rx="12" fill="#F4E8ED" stroke="#851F46" stroke-width="2"/>
+<rect x="35" y="165" width="290" height="46" rx="12" fill="#B5577A"/><rect x="35" y="195" width="290" height="16" fill="#B5577A"/>
+<text x="180" y="195" font-size="19" fill="#fff" font-weight="bold" text-anchor="middle" >Modelo del equipo A</text>
+<circle cx="59" cy="244" r="5" fill="#851F46"/>
+<text x="75" y="250" font-size="17" fill="#4D4D4D" font-weight="normal" text-anchor="start" >Salida con tres centrales</text>
+<circle cx="59" cy="282" r="5" fill="#851F46"/>
+<text x="75" y="288" font-size="17" fill="#4D4D4D" font-weight="normal" text-anchor="start" >Progresión por dentro</text>
+<circle cx="59" cy="320" r="5" fill="#851F46"/>
+<text x="75" y="326" font-size="17" fill="#4D4D4D" font-weight="normal" text-anchor="start" >Tercer hombre entre líneas</text>
+<path d="M500 87 V120 H500 V160" fill="none" stroke="#851F46" stroke-width="2.5"/>
+<circle cx="500" cy="160" r="5" fill="#851F46"/>
+<rect x="355" y="165" width="290" height="190" rx="12" fill="#F4E8ED" stroke="#851F46" stroke-width="2"/>
+<rect x="355" y="165" width="290" height="46" rx="12" fill="#B5577A"/><rect x="355" y="195" width="290" height="16" fill="#B5577A"/>
+<text x="500" y="195" font-size="19" fill="#fff" font-weight="bold" text-anchor="middle" >Modelo del equipo B</text>
+<circle cx="379" cy="244" r="5" fill="#851F46"/>
+<text x="395" y="250" font-size="17" fill="#4D4D4D" font-weight="normal" text-anchor="start" >Pivote entre centrales</text>
+<circle cx="379" cy="282" r="5" fill="#851F46"/>
+<text x="395" y="288" font-size="17" fill="#4D4D4D" font-weight="normal" text-anchor="start" >Progresión por bandas</text>
+<circle cx="379" cy="320" r="5" fill="#851F46"/>
+<text x="395" y="326" font-size="17" fill="#4D4D4D" font-weight="normal" text-anchor="start" >Laterales muy altos</text>
+<path d="M500 87 V120 H820 V160" fill="none" stroke="#851F46" stroke-width="2.5"/>
+<circle cx="820" cy="160" r="5" fill="#851F46"/>
+<rect x="675" y="165" width="290" height="190" rx="12" fill="#F4E8ED" stroke="#851F46" stroke-width="2"/>
+<rect x="675" y="165" width="290" height="46" rx="12" fill="#B5577A"/><rect x="675" y="195" width="290" height="16" fill="#B5577A"/>
+<text x="820" y="195" font-size="19" fill="#fff" font-weight="bold" text-anchor="middle" >Modelo del equipo C</text>
+<circle cx="699" cy="244" r="5" fill="#851F46"/>
+<text x="715" y="250" font-size="17" fill="#4D4D4D" font-weight="normal" text-anchor="start" >Portero como apoyo</text>
+<circle cx="699" cy="282" r="5" fill="#851F46"/>
+<text x="715" y="288" font-size="17" fill="#4D4D4D" font-weight="normal" text-anchor="start" >Circulación paciente</text>
+<circle cx="699" cy="320" r="5" fill="#851F46"/>
+<text x="715" y="326" font-size="17" fill="#4D4D4D" font-weight="normal" text-anchor="start" >Extremos abiertos fijando</text>
+<text x="500" y="395" font-size="19" fill="#5E1531" font-weight="bold" text-anchor="middle" >Mismo estilo, modelos de juego distintos</text>
+</svg>

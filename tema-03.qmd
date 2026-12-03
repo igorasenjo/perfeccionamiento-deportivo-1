@@ -1,0 +1,338 @@
+# Sistemas de juego {#sec-tema3}
+
+## ¿Qué es un sistema de juego?
+
+### Definición
+
+El **sistema de juego** es la disposición inicial de los jugadores en el campo, que los reparte por **líneas** y **posiciones**. Se nombra con números de atrás hacia delante, empezando por el portero: **1-4-3-3**.
+
+Es la **estructura de partida**, no la forma de jugar. La forma de jugar es el modelo de juego (@sec-tema1).
+
+### Un poco de historia
+
+![Evolución histórica de los sistemas de juego.](images/historia.svg){#fig-historia fig-align="center"}
+
+- En los primeros partidos casi todos los jugadores atacaban: el juego consistía en conducir y regatear, y apenas había defensas. Eran habituales sistemas como el 1-2-1-7: dos defensas, un medio y siete delanteros.
+- A finales del siglo XIX se impuso la **pirámide** (1-2-3-5), con una línea de medios estable.
+- En los años 20, tras el cambio de la regla del fuera de juego (1925), se retrasa un medio y aparecen los tres defensas: la **WM** (1-3-2-2-3).
+
+A partir de ahí, la historia de los sistemas es la historia de ir quitando jugadores de delante para ponerlos atrás y en el centro del campo.
+
+::: {.callout-note title="Para saber más"}
+
+[Escocia contra Inglaterra, el primer partido internacional](https://www.fifamuseum.com/en/explore/fifamuseumplus/blog/150-years-ago-today-)  
+[Herbert Chapman, el primer *manager* del fútbol](https://www.panenka.org/miradas/herbert-chapman-el-primer-manager-del-futbol/).
+
+:::
+
+## Posiciones en el campo y funciones
+
+### Defensas
+
+![Posiciones de la línea defensiva.](images/posiciones-defensas.svg){#fig-pos-defensas fig-align="center" width="60%"}
+
+- **Central**: protege la zona central y el área. Duelos, juego aéreo, coberturas y, cada vez más, inicio del juego. Su evolución va de destructor a primer constructor del juego.
+- **Lateral**: defiende su banda en los sistemas de cuatro defensas. En ataque da amplitud o se mete por dentro.
+- **Carrilero**: en los sistemas de tres o cinco defensas ocupa todo el pasillo exterior. Es defensa en fase defensiva y extremo en fase ofensiva. Es una de las posiciones con más exigencia física, porque recorre toda la banda en ataque y en defensa.
+
+::: {.callout-note title="El líbero"}
+El líbero era un defensa libre de marca, **por detrás de los centrales**, que corregía y barría. Fue el símbolo del *catenaccio* italiano. [Beckenbauer](https://www.youtube.com/watch?v=d9a3Z3YdfaI&t=201s) lo convirtió en un jugador que también salía con el balón. Desapareció con la defensa en zona y la línea de fuera de juego. Aun así, en sistemas actuales con defensa de 3, el central del medio suele tener comportamientos propios de un líbero.
+
+Hoy en día esa función de cobertura la asume, en parte, el portero: el **portero «líbero»**. Con defensas cada vez más adelantadas, el portero se coloca lejos de su portería para cubrir el espacio a la espalda de su defensa y anticiparse a los balones en profundidad. También participa en la salida de balón como un jugador de campo más.
+:::
+
+### Centrocampistas
+
+![Posiciones del centro del campo.](images/posiciones-medios.svg){#fig-pos-medios fig-align="center" width="60%"}
+
+- **Mediocentro, mediocentro defensivo o pivote**: juega por delante de la defensa. Da equilibrio, hace coberturas y es el primer pase del equipo. Puede jugar solo o en **doble pivote**.
+- **Mediocentro ofensivo, interior o volante**: juega entre el pivote y la línea delantera. Conecta líneas y llega a las dos áreas.
+- **Mediapunta**: juega entre las líneas rivales. Da el último pase y llega a zonas de remate.
+
+En el 1-4-4-2 aparecen además los **medios de banda**, que dan amplitud y ayudan al lateral en defensa. Muchos equipos usan "volante" como sinónimo de interior; en algunos contextos también se aplica a los medios de banda.
+
+::: {.callout-note title="_Trivote_"}
+Muchos artículos periodísticos ([1](https://www.marca.com/2011/04/17/futbol/equipos/real_madrid/1303073586.html), [2](https://www.sportaragon.com/futbol-aragon/sd-huesca/el-trivote-opcion-u-obligacion/20151023075048093815.html)) han puesto de moda la idea del _trivote_ para referirse a la alineación de tres centrocampistas de perfil predominantemente defensivo o de equilibrio, buscando priorizar el control y la seguridad defensiva por encima de la creatividad.
+:::
+
+### Delanteros
+
+![Posiciones de la línea delantera.](images/posiciones-delanteros.svg){#fig-pos-delanteros fig-align="center" width="60%"}
+
+- **Delantero centro**: referencia del ataque. Fija a los centrales, remata, juega de espaldas y ataca el espacio a la espalda de la defensa.
+- **Segundo punta**: juega alrededor del delantero centro, entre líneas. Se asocia, llega y remata.
+- **Extremos**: dan amplitud y desbordan.
+  - **A pierna natural**: buscan la línea de fondo y el centro.
+  - **A pierna cambiada**: atacan en diagonal hacia dentro para pasar o tirar.
+
+El **falso 9** es un delantero centro que abandona la zona de remate para bajar a recibir entre líneas, arrastrando o descolocando a los centrales.
+
+## Líneas de juego
+
+### Las líneas
+
+![Líneas de juego.](images/lineas.svg){#fig-lineas fig-align="center" width="50%"}
+
+- Los jugadores de campo se agrupan en **líneas**: defensiva, de medios y delantera.
+- Hay sistemas de **tres líneas** (1-4-4-2) y de **cuatro líneas** (1-4-2-3-1).
+- También hay sistemas con **más líneas**: se podría argumentar que un 1-4-4-2 en rombo tiene cinco (1-4-1-2-1-2).
+
+El número de líneas no siempre es evidente: en un 1-4-3-3 el pivote puede formar una línea propia, con lo que el sistema funciona como 1-4-1-2-3. Cuantas más líneas, más alturas distintas y más líneas de pase, pero también más distancia que cubrir entre la primera y la última línea.
+
+### Relaciones entre líneas
+
+- **Distancia entre líneas**: un equipo **corto** reduce espacios y facilita ayudas; uno **largo** deja espacios entre sus líneas, pero también dificulta los marcajes del equipo rival.
+- **Escalonamiento**: jugadores a distinta altura y carril crean líneas de pase y triángulos.
+- **Amplitud y profundidad**: quién ocupa los carriles exteriores y quién estira al rival.
+- **Superioridades por zonas**: al enfrentarse dos sistemas, en cada zona hay superioridad, igualdad o inferioridad.
+
+::: {.callout-tip title="Para pensar"}
+Un 1-4-4-2 contra un 1-4-3-3: ¿dónde tiene superioridad cada equipo?
+:::
+
+::: {.callout-note title="Solución" collapse="true"}
+El 1-4-3-3 tiene tres medios contra dos en el centro, y en su salida, los dos centrales y el pivote contra los dos puntas. El 1-4-4-2, a cambio, tiene superioridad en su propia salida: cuatro defensas contra tres atacantes. Esta lectura de superioridades es la base para ajustar el sistema al rival; la desarrollamos en el apartado [-@sec-enfrentamiento].
+:::
+
+### Basculaciones
+
+![Basculación defensiva.](images/basculacion.svg){#fig-basculacion fig-align="center"}
+
+**Bascular** es desplazar las líneas hacia el lado del balón, manteniendo las distancias y escalonamientos correctos entre jugadores y entre líneas. El objetivo es contrarrestar o crear superioridades y cerrar espacios cerca del balón, asumiendo que queda libre el lado débil, el más alejado del balón.
+
+Si el balón cambia de orientación, todo el bloque bascula hacia el otro lado. Exige coordinación y es una de las acciones más repetidas en defensa. La basculación también existe en ataque: el equipo se desplaza para acompañar el balón y ofrecer apoyos.
+
+### Espacios intermedios
+
+El sistema no solo coloca a los jugadores: también deja **espacios intermedios** entre ellos. Saber ocuparlos y aprovecharlos en ataque, y cerrarlos en defensa, es una de las claves del juego.
+
+- **Espacios entre líneas**: el hueco entre dos líneas rivales, por ejemplo entre su defensa y sus medios.
+  - Un jugador que recibe ahí, perfilado, puede girar y encarar.
+  - Genera dudas en el rival: ¿sale el central o retrocede el medio?
+- **Espacios dentro de una línea**: el hueco entre dos jugadores de la misma línea, como entre lateral y central o entre los dos centrales.
+  - Se aprovechan con pases o desmarques que atraviesan la línea.
+  - Atacarlos obliga al rival a cerrarse, lo que libera las bandas.
+- **Espacio a la espalda de la última línea**: entre la defensa rival y su portero.
+  - Se ataca con desmarques de ruptura, sobre todo si el rival defiende adelantado.
+
+Para aprovechar un espacio intermedio no basta con estar en él. Hay que **llegar en el momento adecuado** y, a menudo, **fijar o atraer** antes a un rival para que ese espacio aparezca.
+
+
+## Variantes del sistema
+
+### Concepto
+
+- Una **variante** es una modificación del sistema base que adopta el equipo según la **fase** o la **situación** del partido.
+- El sistema base es la referencia. Durante el juego, el equipo se **transforma**.
+- Muchos equipos tienen un **sistema con balón** y otro **sin balón**: un 1-4-3-3 que defiende en 1-4-5-1, o un 1-3-5-2 que defiende en 1-5-3-2.
+
+### Ejemplo: del 1-4-3-3 al 1-3-4-3
+
+![Variante del 1-4-3-3 al 1-3-4-3 en la salida de balón.](images/variante-433.svg){#fig-variante fig-align="center"}
+
+1. El pivote se incrusta entre los centrales y forma una línea de tres.
+2. Los centrales se abren hacia las bandas para ampliar la salida.
+3. Los laterales, liberados de la salida, suben y actúan como carrileros.
+4. Los interiores retrasan su posición y ocupan el centro del campo, por delante de la línea de tres.
+5. Los extremos y el delantero centro mantienen su posición.
+
+Resultado: superioridad de 3 contra 2 ante una presión con dos puntas, y amplitud con los carrileros.
+
+## Tipos de sistemas de juego
+
+### Criterios de clasificación
+
+| Criterio | Clasificación |
+|:---------|:--------------|
+| **Número de defensas** | Tres, cuatro o cinco defensas |
+| **Número de delanteros** | Uno, dos o tres puntas |
+| **Número de líneas** | Tres o cuatro líneas |
+| **Estructura del centro del campo** | En línea, en triángulo, en rombo, en cuadrado |
+| **Intención** | Ofensivos, equilibrados o defensivos |
+| **Simetría** | Simétricos o asimétricos |
+| **Fase del juego** | Sistema con balón y sistema sin balón |
+
+: Criterios para clasificar los sistemas de juego. {#tbl-clasificacion}
+
+La intención no la da solo el sistema. Un 1-5-3-2 con carrileros muy altos puede ser más ofensivo que un 1-4-3-3 que defiende en bloque bajo.
+
+### ¿Qué hace fuerte o débil a un sistema?
+
+Son criterios generales: sirven para analizar cualquier sistema, el propio o el del rival.
+
+**Fortalezas**:
+
+- **Superioridad numérica** en las zonas clave, sobre todo en el centro.
+- **Escalonamiento**: jugadores a distintas alturas, que crean triángulos y líneas de pase.
+- **Amplitud y profundidad** ocupadas: alguien en los carriles exteriores y alguien que estira al rival.
+- **Coberturas**: líneas con varios jugadores que se ayudan entre sí.
+- **Equilibrio** entre los jugadores por delante y por detrás del balón.
+
+**Debilidades**:
+
+- **Líneas de un solo jugador**: no cubren el ancho, se superan con facilidad y no tienen coberturas.
+- **Pocas líneas**: dejan grandes espacios entre ellas.
+- **Muchas líneas**: equipo largo, con pocos jugadores en cada línea.
+- **Falta de amplitud**: sin jugadores fijos en las bandas, todo depende de los laterales o carrileros.
+- **Líneas planas**: jugadores a la misma altura, que se tapan entre sí y caen con un solo pase.
+- **Dependencia física de una posición**: por ejemplo, un carrilero que tiene que recorrer toda la banda.
+
+Las fortalezas y debilidades dependen siempre del rival: una línea de un solo jugador es un problema si el rival carga esa zona, pero no si la evita.
+
+### Sistemas con cuatro defensas
+
+::: {#fig-sis-4 layout-ncol=4}
+![](images/sis-1-4-4-2.svg){fig-alt="1-4-4-2"}
+
+![](images/sis-1-4-4-2-rombo.svg){fig-alt="1-4-4-2 en rombo"}
+
+![](images/sis-1-4-3-3.svg){fig-alt="1-4-3-3"}
+
+![](images/sis-1-4-2-3-1.svg){fig-alt="1-4-2-3-1"}
+
+Sistemas con cuatro defensas.
+:::
+
+![](images/leyenda.svg){fig-align="center" width="60%"}
+
+| Sistema | Puntos fuertes | Puntos débiles |
+|:--------|:---------------|:---------------|
+| **1-4-4-2** | Ocupación equilibrada del ancho. Dos puntas para presionar a los centrales. | Inferioridad en el centro ante tres medios. Poca conexión entre líneas. |
+| **1-4-4-2 rombo** | Superioridad en el centro. Mediapunta entre líneas. | Poca amplitud: depende de los laterales o caídas de los interiores a banda. Bandas expuestas en defensa. |
+| **1-4-3-3** | Amplitud con los extremos. Muchos triángulos. Presión alta con tres. | Pivote expuesto si los interiores no ayudan. Delantero siempre en inferioridad contra centrales. |
+| **1-4-2-3-1** | Solidez con el doble pivote. Mediapunta entre líneas. | Delantero centro aislado. Distancia entre el doble pivote y el ataque. |
+
+: Características de los sistemas con cuatro defensas. {#tbl-sis-4}
+
+El 1-4-2-3-1 se transforma con facilidad en un 1-4-4-1-1 en defensa, con los extremos cerrando junto al doble pivote.
+
+### Sistemas con tres defensas
+
+::: {#fig-sis-3 layout-ncol=4}
+![](images/sis-1-3-4-3.svg){fig-alt="1-3-4-3"}
+
+![](images/sis-1-3-4-3-rombo.svg){fig-alt="1-3-4-3 en rombo"}
+
+![](images/sis-1-3-4-3-cuadrado.svg){fig-alt="1-3-4-3 en cuadrado"}
+
+![](images/sis-1-3-5-2.svg){fig-alt="1-3-5-2"}
+
+Sistemas con tres defensas.
+:::
+
+![](images/leyenda.svg){fig-align="center" width="60%"}
+
+| Sistema | Puntos fuertes | Puntos débiles |
+|:--------|:---------------|:---------------|
+| **1-3-4-3** | Amplitud con los carrileros y tres atacantes. | Espacio a la espalda de los carrileros. Dos medios en el centro. |
+| **1-3-4-3 rombo** | Superioridad en el centro y muchos jugadores por delante del balón. | Muy expuesto en las transiciones defensivas. Exige centrales rápidos. |
+| **1-3-4-3 cuadrado** | Dos mediapuntas ocupando los pasillos interiores. | Las bandas dependen solo de los extremos. |
+| **1-3-5-2** | Control del centro con tres medios y dos puntas. | Carrileros muy exigidos. Difícil presionar en anchura. |
+
+: Características de los sistemas con tres defensas. {#tbl-sis-3}
+
+La diferencia entre los sistemas de tres y de cinco defensas muchas veces es solo la altura de los carrileros: un 1-3-5-2 en ataque suele ser un 1-5-3-2 en defensa. La intención ofensiva o defensiva define la altura de los carrileros en las distintas fases del juego.
+
+### Sistemas con cinco defensas
+
+::: {#fig-sis-5 layout-ncol=3}
+![](images/sis-1-5-3-2.svg){fig-alt="1-5-3-2"}
+
+![](images/sis-1-5-4-1.svg){fig-alt="1-5-4-1"}
+
+![](images/sis-1-5-2-3.svg){fig-alt="1-5-2-3"}
+
+Sistemas con cinco defensas.
+:::
+
+![](images/leyenda.svg){fig-align="center" width="60%"}
+
+| Sistema | Puntos fuertes | Puntos débiles |
+|:--------|:---------------|:---------------|
+| **1-5-3-2** | Solidez atrás y dos puntas para salir al contraataque. | Poca presión sobre la salida rival. |
+| **1-5-4-1** | Bloque muy compacto, difícil de superar por dentro y por fuera. | Delantero centro aislado. Cuesta salir con el balón. |
+| **1-5-2-3** | Tres atacantes preparados para las transiciones. | Inferioridad en el centro con solo dos medios. |
+
+: Características de los sistemas con cinco defensas. {#tbl-sis-5}
+
+Son sistemas asociados al bloque bajo y al contraataque.
+
+### Posicionamiento de los mediocentros
+
+![Estructuras del centro del campo.](images/mediocentros.svg){#fig-mediocentros fig-align="center"}
+
+| Estructura | Disposición | Sistema de ejemplo | Claves |
+|:-----------|:------------|:-------------------|:-------|
+| **2 + 2** | Doble pivote y dos medios altos. | 1-4-2-2-2 o 1-3-4-3 en cuadrado | Mucha presencia en el carril central, pero deja las bandas a los laterales. |
+| **1 + 2** | Pivote y dos interiores. | 1-4-3-3 | Los interiores pueden incorporarse a situaciones de ataque, pero el pivote queda solo si no se le ayuda. |
+| **2 + 1** | Doble pivote y mediapunta. | 1-4-2-3-1 | Más protección delante de la defensa, menos jugadores llegando. |
+| **1 + 2 + 1** | Pivote, dos interiores y mediapunta (rombo). | 1-4-4-2 en rombo | Cubre las tres alturas del centro del campo, pero deja las bandas a los laterales. |
+| **3 + 1** | Tres medios y mediapunta. | 1-4-3-1-2 | Mucha densidad en el centro y un mediapunta que conecta con las dos puntas. |
+
+: Estructuras del centro del campo. {#tbl-mediocentros tbl-colwidths="[13,25,22,40]"}
+
+La estructura del centro del campo determina varias cosas del juego del equipo:
+
+- **Cuántos jugadores hay en el carril central** y, por tanto, si el equipo estará en superioridad, igualdad o inferioridad ante los medios rivales.
+- **A cuántas alturas se ocupa el centro del campo**: una estructura en línea ofrece menos líneas de pase que una escalonada (triángulo, rombo).
+- **Quién protege a la defensa**: un solo pivote cubre menos espacio que un doble pivote, pero libera a un jugador más para atacar.
+- **Quién ocupa las bandas**: cuantos más medios se concentran por dentro, más dependen las bandas de los laterales o los carrileros.
+
+### Sistemas asimétricos
+
+Un **sistema asimétrico** es aquel en el que un lado del equipo se organiza de forma distinta al otro. Se utiliza por varios motivos:
+
+- El **perfil de los jugadores**: un lateral muy ofensivo y otro más defensivo, o un extremo que juega por dentro.
+- **Sobrecargar un lado** para atacar por ahí o para atraer al rival y cambiar de orientación.
+- Aprovechar una **debilidad del rival** en una banda concreta.
+
+El riesgo es que el lado que se descompensa necesita **vigilancias** en la transición defensiva.
+
+![Ejemplo de sistema asimétrico.](images/asimetrico.svg){#fig-asimetrico fig-align="center"}
+
+En el ejemplo de la @fig-asimetrico, el equipo defiende en un 1-4-4-2 simétrico y la asimetría aparece en ataque: el extremo izquierdo deja la banda al lateral y se mete por dentro, mientras que el extremo derecho se queda abierto.
+
+
+## Enfrentamiento entre sistemas {#sec-enfrentamiento}
+
+### 1-4-3-3 contra 1-4-4-2
+
+![Enfrentamiento entre un 1-4-3-3 y un 1-4-4-2.](images/enfrentamiento.svg){#fig-enfrentamiento fig-align="center"}
+
+::: {.callout-tip title="Antes de seguir leyendo"}
+Identifica en la @fig-enfrentamiento dónde hay superioridad, igualdad o inferioridad en cada zona del campo.
+:::
+
+### Ideas para cada sistema
+
+#### Con el 1-4-3-3
+
+- **3 contra 2 en el centro**: buscar al interior libre o al tercer hombre.
+- **Salida con ventaja**: cuatro defensas y el pivote contra dos puntas.
+- El **pivote** recibe entre puntas y mediocentros para progresar. Posibilidad de salida de 3 con centrales y pivote.
+- Los **extremos fijan** a los laterales y los interiores atacan el espacio entre lateral y central.
+- En defensa, un interior puede **saltar a presionar** y los extremos aprietan a los laterales rivales.
+
+#### Con el 1-4-4-2
+
+- **Superioridad en la salida**: centrales y laterales (con el portero) contra los tres atacantes rivales. Si los extremos presionan a los centrales, el lateral queda libre, lo que obliga a saltar a un interior.
+- **Fijar a los centrales** con los dos puntas: así el pivote rival tiene que quedarse cerca de su defensa y no puede ayudar en otras zonas.
+- **Juego directo y segundas jugadas** cuando el centro está cerrado: los dos puntas disputan el balón y los medios de banda atacan los espacios.
+- **Bloque defensivo compacto**: dos líneas de cuatro muy juntas, con los dos mediocentros protegiendo el centro.
+
+## Lo que tienes que saber {.unnumbered}
+
+::: {.callout-important title="Imprescindible del tema"}
+
+1. **El sistema de juego** es la disposición inicial de los jugadores por líneas y posiciones. Se nombra de atrás hacia delante, empezando por el portero (1-4-3-3). Es la estructura de partida, no la forma de jugar.
+2. **Cada posición tiene sus funciones**: central, lateral y carrilero en defensa; pivote, interior y mediapunta en el centro del campo; delantero centro, segundo punta y extremos en ataque.
+3. **Las líneas y sus relaciones** explican cómo funciona un sistema: distancia entre líneas, escalonamiento, amplitud y profundidad, y superioridades por zonas.
+4. **Basculación**: desplazar el bloque hacia el lado del balón, manteniendo distancias y asumiendo dejar libre el lado débil.
+5. **Espacios intermedios**: entre líneas, dentro de una línea y a la espalda de la última línea. Se ocupan y aprovechan en ataque y se cierran en defensa.
+6. **Variantes**: el sistema base se transforma durante el juego. Muchos equipos tienen un sistema con balón y otro sin balón.
+7. **Los sistemas se clasifican** por el número de defensas, de delanteros y de líneas, la estructura del centro del campo, la intención, la simetría y la fase del juego.
+8. **Fortalezas y debilidades generales**: un sistema es fuerte si tiene superioridad en zonas clave, escalonamiento, amplitud, coberturas y equilibrio; es débil si tiene líneas de un solo jugador, líneas planas, falta de amplitud o demasiadas o muy pocas líneas.
+9. **La estructura del centro del campo** (2 + 2, 1 + 2, 2 + 1, 1 + 2 + 1, 3 + 1) determina cuántos jugadores hay por dentro, a cuántas alturas, quién protege a la defensa y quién ocupa las bandas.
+10. **Al enfrentar dos sistemas** hay que leer, zona a zona, dónde hay superioridad, igualdad o inferioridad. Ningún sistema gana por sí mismo: la ventaja aparece si el equipo aprovecha sus superioridades y protege sus inferioridades.
+
+:::

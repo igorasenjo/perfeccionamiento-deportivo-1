@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 485 481" width="485" height="481" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5E1531"/></marker></defs>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#D9B3C3" stroke-width="2"/></pattern></defs>
+<rect x="20.0" y="20.0" width="285.6" height="441.0" fill="#FAF6F7" stroke="#D9B3C3" stroke-width="2" />
+<line x1="20.0" y1="240.5" x2="305.6" y2="240.5" stroke="#D9B3C3" stroke-width="1.5"/>
+<circle cx="162.8" cy="240.5" r="38.4" fill="none" stroke="#D9B3C3" stroke-width="1.5"/>
+<rect x="78.1" y="391.7" width="169.3" height="69.3" fill="none" stroke="#D9B3C3" stroke-width="1.5" />
+<rect x="124.3" y="437.9" width="76.9" height="23.1" fill="none" stroke="#D9B3C3" stroke-width="1.5" />
+<circle cx="162.8" cy="414.8" r="2.1" fill="#D9B3C3"/>
+<rect x="78.1" y="20.0" width="169.3" height="69.3" fill="none" stroke="#D9B3C3" stroke-width="1.5" />
+<rect x="124.3" y="20.0" width="76.9" height="23.1" fill="none" stroke="#D9B3C3" stroke-width="1.5" />
+<circle cx="162.8" cy="66.2" r="2.1" fill="#D9B3C3"/>
+<rect x="28.4" y="343.4" width="268.8" height="42.0" rx="10" fill="#F4E8ED" stroke="#851F46" stroke-width="1.5" opacity="0.9"/>
+<path d="M317.6 343.4 h8 V385.4 h-8" fill="none" stroke="#851F46" stroke-width="2"/>
+<text x="335.6" y="369.4" font-size="17" fill="#851F46" font-weight="bold" text-anchor="start" >Línea defensiva</text>
+<rect x="28.4" y="213.2" width="268.8" height="88.2" rx="10" fill="#F4E8ED" stroke="#851F46" stroke-width="1.5" opacity="0.9"/>
+<path d="M317.6 213.2 h8 V301.4 h-8" fill="none" stroke="#851F46" stroke-width="2"/>
+<text x="335.6" y="262.3" font-size="17" fill="#851F46" font-weight="bold" text-anchor="start" >Línea de medios</text>
+<rect x="28.4" y="87.2" width="268.8" height="54.6" rx="10" fill="#F4E8ED" stroke="#851F46" stroke-width="1.5" opacity="0.9"/>
+<path d="M317.6 87.2 h8 V141.8 h-8" fill="none" stroke="#851F46" stroke-width="2"/>
+<text x="335.6" y="119.5" font-size="17" fill="#851F46" font-weight="bold" text-anchor="start" >Línea delantera</text>
+<circle cx="162.8" cy="440.0" r="10.9" fill="#8C8C8C" stroke="#fff" stroke-width="1.5" opacity="1"/>
+<circle cx="53.6" cy="356.0" r="10.9" fill="#5E1531" stroke="#fff" stroke-width="1.5" opacity="1"/>
+<circle cx="125.0" cy="377.0" r="10.9" fill="#5E1531" stroke="#fff" stroke-width="1.5" opacity="1"/>
+<circle cx="200.6" cy="377.0" r="10.9" fill="#5E1531" stroke="#fff" stroke-width="1.5" opacity="1"/>
+<circle cx="272.0" cy="356.0" r="10.9" fill="#5E1531" stroke="#fff" stroke-width="1.5" opacity="1"/>
+<circle cx="162.8" cy="284.6" r="10.9" fill="#851F46" stroke="#fff" stroke-width="1.5" opacity="1"/>
+<circle cx="108.2" cy="230.0" r="10.9" fill="#851F46" stroke="#fff" stroke-width="1.5" opacity="1"/>
+<circle cx="217.4" cy="230.0" r="10.9" fill="#851F46" stroke="#fff" stroke-width="1.5" opacity="1"/>
+<circle cx="57.8" cy="125.0" r="10.9" fill="#B5577A" stroke="#fff" stroke-width="1.5" opacity="1"/>
+<circle cx="267.8" cy="125.0" r="10.9" fill="#B5577A" stroke="#fff" stroke-width="1.5" opacity="1"/>
+<circle cx="162.8" cy="104.0" r="10.9" fill="#B5577A" stroke="#fff" stroke-width="1.5" opacity="1"/>
+</svg>

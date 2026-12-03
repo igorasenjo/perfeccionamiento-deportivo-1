@@ -1,0 +1,175 @@
+# Principios y subprincipios de juego {#sec-tema2}
+
+## Del estilo al modelo de juego
+
+En el @sec-tema1 vimos que el juego se organiza en fases, y que el estilo y el modelo de juego son conceptos distintos aunque a menudo se usen como sinónimos. Para separarlos, el criterio más útil es el **nivel de generalidad**:
+
+- El **estilo de juego** identifica de manera **general** la idea o propuesta táctica de un equipo. Puede ser **común** a equipos distintos y responde a la pregunta "¿a qué tipo de equipo se parece?".
+- El **modelo de juego** es la plasmación **específica, única e irrepetible** de esa idea. Se adapta a los **jugadores** disponibles, al **contexto** y a la **identidad** del club, y responde a la pregunta "¿cómo juega exactamente este equipo?".
+
+Antes de entrar en los principios de juego, que son el núcleo del modelo, conviene completar esta idea con tres cuestiones: cómo un mismo estilo da lugar a modelos distintos, qué significa que un equipo tenga identidad y si hay estilos más eficaces que otros.
+
+### Un estilo, varios modelos
+
+![Un mismo estilo concretado en modelos de juego distintos.](images/estilo-modelos.svg){#fig-estilo-modelos fig-align="center"}
+
+Los tres equipos de la @fig-estilo-modelos comparten un estilo combinativo: quieren el balón, salir desde atrás y progresar con pase corto. Pero cada uno lo concreta de forma distinta según sus jugadores: cómo salen, por dónde progresan, quién fija y quién recibe.
+
+
+::: {.callout-tip title="Para la reflexión"}
+Busca un ejemplo real de dos equipos que compartan estilo de juego pero tengan un modelo distinto. ¿En qué se diferencian?
+:::
+
+### Identidad y consistencia
+
+Cuando decimos que un equipo tiene un estilo o un modelo reconocible, hablamos de dos ideas:
+
+- **Identidad**: los rasgos reconocibles del equipo, los que permiten decir "así juega este equipo".
+- **Consistencia**: esos rasgos aparecen de forma **regular**, partido a partido y en los distintos momentos del juego.
+
+![Continuo entre estilos rígidos y estilos fluidos.](images/rigido-fluido.svg){#fig-rigido-fluido fig-align="center" width="100%"}
+
+**Identidad no es rigidez.** Entre un estilo rígido, que se mantiene sea cual sea el rival, y uno fluido, que se adapta a cada partido, hay muchas posiciones intermedias (@fig-rigido-fluido). Lo que mueve a un equipo hacia un extremo u otro es:
+
+- La idea del entrenador.
+- El perfil de los jugadores.
+- El nivel de la competición y los objetivos del equipo.
+- El rival.
+- El contexto: jugar en casa o fuera, el marcador.
+
+Los equipos con más recursos tienden a imponer su idea; los que tienen menos, a adaptarse más al rival.
+
+::: {.callout-tip title="Para la reflexión"}
+¿Un equipo con estilo fluido tiene identidad?
+:::
+
+### ¿Hay estilos de juego más efectivos?
+
+**No hay un estilo superior en abstracto.** Un mismo estilo puede ser muy eficaz con unos jugadores y ante un rival, y fracasar con otros jugadores o ante otro rival.
+
+![Factores que condicionan la eficacia de un estilo de juego.](images/eficacia-estilo.svg){#fig-eficacia fig-align="center"}
+
+Lo que marca la diferencia es:
+
+- La **coherencia** entre la idea y los jugadores.
+- La **calidad de ejecución**.
+- La **capacidad de adaptación** cuando el partido lo exige.
+
+Hay que tener cuidado al medir el estilo con datos: tener mucha posesión no significa jugar a la posesión. Un equipo puede tener el balón simplemente porque el rival se lo cede y espera atrás. Además, muchos estudios sobre la eficacia de los estilos son descriptivos: relacionan estilo y resultado, pero no pueden establecer causalidad.
+
+
+## Elementos del modelo de juego
+
+![Elementos que conforman el modelo de juego (adaptado de Martín-Barrero y Martínez-Cabrera, 2019).](images/elementosmdj.svg){#fig-elementos-mdj fig-align="center"}
+
+## Principios de juego
+
+### ¿Qué son los principios de juego?
+
+Los principios de juego son los **comportamientos** que el entrenador quiere que su equipo manifieste **de forma regular** en cada fase del juego. Cumplen tres funciones:
+
+- Dan **organización** al equipo: todos saben qué hacer y para qué.
+- Construyen la **identidad** del modelo.
+- Se organizan en una **jerarquía** (@fig-jerarquia).
+
+![Jerarquía de principios, subprincipios y sub-subprincipios.](images/jerarquia-principios.svg){#fig-jerarquia fig-align="center" width="65%"}
+
+Cuanto más se baja en la jerarquía, más concreto es el comportamiento y menor es la escala: del equipo entero a un sector o grupo de jugadores y, finalmente, al jugador. Los principios no son instrucciones cerradas: indican una intención que el jugador interpreta en cada situación.
+
+### Principios fundamentales y principios del modelo
+
+Los **principios fundamentales** son comunes a **cualquier equipo**, porque responden a la lógica del juego. Se corresponden con los **objetivos secuenciales del juego** (@tbl-osj):
+
+- **En ataque**: construir situaciones de ataque, construir situaciones de finalización y finalizar.
+- **En defensa**: evitar la construcción de situaciones de ataque, evitar la construcción de situaciones de finalización y evitar la finalización.
+
+Los **principios del modelo** son **propios de cada equipo** y concretan **cómo** quiere cumplir esos objetivos. Por ejemplo:
+
+- "Progresamos por dentro buscando al tercer hombre".
+- "Tras pérdida, presionamos al poseedor y cerramos sus opciones cercanas".
+
+Lo que diferencia un modelo de otro no son los principios fundamentales, que son los mismos para todos, sino la forma de concretarlos. Dos equipos que quieren progresar pueden hacerlo de forma muy distinta: uno por dentro con pase corto y otro por fuera con juego largo.
+
+### Cómo plantear los principios del modelo
+
+1. **Parte de los jugadores y del contexto**: qué saben hacer, qué exige la competición, qué espera el club.
+2. **Organízalos por fases y objetivos**: construir, finalizar, recuperar, proteger...
+3. **Formula intenciones, no órdenes cerradas**: qué queremos conseguir y para qué.
+4. **Pocos y jerarquizados**: entre dos y cuatro principios por fase suelen ser suficientes.
+5. **Coherentes entre fases**: cómo ataco condiciona cómo defiendo tras perder el balón. Por ejemplo, si atacamos con muchos jugadores por delante del balón, el principio de presión tras pérdida es casi obligatorio.
+6. **Observables**: que se puedan entrenar y evaluar.
+
+::: {.callout-warning title="Errores frecuentes"}
+- Copiar el modelo de otro equipo sin tener sus jugadores.
+- Plantear demasiados principios.
+- Formularlos de forma tan abierta que no se pueden observar.
+:::
+
+### Ejemplo: de la fase al comportamiento
+
+| | Ataque organizado | Transición defensiva |
+|:--|:------------------|:--------------------------|
+| **Objetivo** | Construir situaciones de ataque. | Evitar la construcción de situaciones de ataque. |
+| **Principio** | Iniciar en corto para atraer y superar la primera presión. | Recuperar el balón cerca de donde se ha perdido. |
+| **Subprincipios** | Centrales abiertos y portero como apoyo. Pivote perfilado entre las líneas de presión. Laterales altos para fijar. | Presión inmediata al poseedor. Cerrar las líneas de pase cercanas. Basculación del resto hacia el balón. |
+
+: De la fase del juego a los subprincipios. {#tbl-ejemplo-principios}
+
+Las dos fases de la @tbl-ejemplo-principios son coherentes entre sí: si construimos en corto atrayendo al rival, perderemos balones en zonas donde tenemos a muchos jugadores cerca, y eso facilita la presión tras pérdida.
+
+
+## Subprincipios de juego
+
+### ¿Qué son los subprincipios?
+
+Los subprincipios son el **desglose** de un principio en comportamientos **más concretos**. Responden a la pregunta **¿cómo?** y bajan de escala: del **equipo** a los **sectores**, los **grupos** de jugadores y el **jugador**.
+
+> **Principio**: progresar por dentro.
+>
+> **Subprincipio**: generar superioridad entre líneas con el interior y el mediapunta.
+>
+> **Sub-subprincipio**: el interior recibe perfilado para girar hacia la portería rival.
+
+Un mismo principio puede tener subprincipios distintos según los jugadores disponibles. Si el mediapunta no gira bien, el subprincipio tendrá que buscar otra solución.
+
+### ¿Es importante el uso de subprincipios en la planificación?
+
+Sí, porque:
+
+- Permiten pasar de la **idea a la tarea**.
+- Ordenan la **progresión**: de lo simple a lo complejo, de lo individual a lo colectivo.
+- Dan contenido concreto a cada **sesión** del microciclo.
+- Facilitan **evaluar**, porque son comportamientos observables.
+- Mejoran la **comunicación** con jugadores y *staff*.
+
+Pero hay que tener cuidado con:
+
+- El **exceso de detalle**, que mecaniza el juego y quita creatividad.
+- **Fragmentar** el juego: un subprincipio siempre tiene sentido dentro de su principio.
+- Olvidar que el **contexto** cambia: rival, marcador, estado de los jugadores.
+
+La planificación puede organizarse alrededor de los principios: cada día del microciclo se prioriza un principio o subprincipio, y la tarea se diseña para que ese comportamiento aparezca muchas veces.
+
+Desde el punto de vista de la preparación física, la escala del subprincipio (individual, grupal o colectiva) condiciona el espacio y el número de jugadores de la tarea y, por tanto, su carga.
+
+### Del principio a la tarea
+
+![Del principio de juego a la tarea de entrenamiento.](images/principio-tarea.svg){#fig-principio-tarea fig-align="center" width="100%"}
+
+**La tarea es buena si el subprincipio aparece muchas veces y en condiciones parecidas a las del partido.**
+
+## Lo que tienes que saber {.unnumbered}
+
+::: {.callout-important title="Imprescindible del tema"}
+
+1. **Un mismo estilo da lugar a modelos distintos**: cada equipo lo concreta según sus jugadores y su contexto.
+2. **Identidad y consistencia**: la identidad son los rasgos reconocibles de un equipo; la consistencia, que esos rasgos aparezcan de forma regular. **Identidad no es rigidez**.
+3. **No hay un estilo superior en abstracto**: su eficacia depende de los jugadores, el rival y el contexto. Marcan la diferencia la coherencia entre idea y jugadores, la calidad de ejecución y la capacidad de adaptación.
+4. **El modelo de juego se compone de elementos formales** (plantilla, ciclo de juego, objetivos secuenciales y sistema de juego) **y funcionales** (estilo, principios y subprincipios, funciones por puesto, patrones ante el rival y ABP).
+5. **Los principios de juego** son los comportamientos que el entrenador quiere que el equipo manifieste de forma regular en cada fase. Dan organización e identidad.
+6. **Se organizan en una jerarquía**: principio, subprincipio y sub-subprincipio. Cuanto más se baja, más concreto es el comportamiento y menor la escala (del equipo al jugador).
+7. **Principios fundamentales y principios del modelo**: los fundamentales son comunes a todos los equipos (los objetivos secuenciales del juego); los del modelo concretan cómo los cumple cada equipo.
+8. **Para plantear los principios**: partir de los jugadores y el contexto, organizarlos por fases, formular intenciones y no órdenes, que sean pocos, coherentes entre fases y observables.
+9. **Los subprincipios llevan de la idea a la tarea**: ordenan la progresión, dan contenido a cada sesión y permiten evaluar. Una tarea es buena si el subprincipio aparece muchas veces y en condiciones parecidas a las del partido.
+
+:::

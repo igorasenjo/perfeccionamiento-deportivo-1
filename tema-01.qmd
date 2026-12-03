@@ -1,0 +1,209 @@
+# Elementos tácticos del juego {#sec-tema1}
+
+## Introducción
+
+La táctica es la forma en que un equipo organiza su comportamiento durante el juego. En este tema estudiaremos dos de sus elementos básicos: las **fases del juego** y la diferencia entre **estilo** y **modelo de juego**. En los temas siguientes abordaremos los principios de juego (@sec-tema2), los sistemas de juego (@sec-tema3) y las acciones a balón parado (@sec-tema4).
+
+## Fases del juego
+
+### El ciclo de juego
+
+El juego puede entenderse como un **ciclo** compuesto por fases dinámicas, en las que el balón está en juego, y fases estáticas, en las que el juego está detenido. Ese ciclo depende de dos criterios: **quién tiene el balón** y **en qué momento lo tiene**.
+
+Aunque el juego se divida en partes para poder analizarlo y entrenarlo, siempre debe verse y transmitirse de forma holística. Las fases son una herramienta para ordenar el juego, no compartimentos estancos.
+
+### Fases de ataque y defensa
+
+Atendiendo a la posesión del balón, el juego tiene dos fases esenciales:
+
+- **Fase de ataque u ofensiva**: el equipo tiene el balón.
+- **Fase de defensa o defensiva**: el rival tiene el balón.
+
+Aunque estas dos fases son la base del juego (tengo el balón y ataco; el rival tiene el balón y defiendo), la realidad táctica es más rica: entre una y otra hay momentos de transición. Por eso se pueden identificar cuatro fases, que se resumen en la @tbl-momentos:
+
+| Fase | Situación |
+|:-----|:----------|
+| Ataque | El propio equipo tiene la posesión del balón y el rival está organizado defensivamente. |
+| Transición defensiva | Momento en el que el equipo pierde la posesión del balón. |
+| Defensa | El rival tiene la posesión del balón y el propio equipo está organizado defensivamente. |
+| Transición ofensiva | Momento en el que el equipo recupera el balón, con opción de contraataque o ataque rápido. |
+
+: Fases del juego. {#tbl-momentos}
+
+El paso de una fase a otra sigue una lógica circular (@fig-ciclo):
+
+![Ciclo de juego.](images/fasesdejuego.svg){#fig-ciclo fig-align="center" width="65%"}
+
+::: {.callout-tip title="Nota terminológica"}
+
+La terminología varía según el autor. Las transiciones ofensiva y defensiva también se denominan **transición defensa-ataque** y **transición ataque-defensa**, respectivamente. Algunos autores se refieren a ellas incluso como **contraataque** y **organización defensiva**.
+
+:::
+
+### Objetivos secuenciales del juego
+
+Cada fase tiene una finalidad general (marcar o evitar el gol), pero para llegar a ella el equipo tiene que ir cumpliendo objetivos intermedios. A estos objetivos parciales los llamamos **objetivos secuenciales del juego (OSJ)**: la sucesión de finalidades que conducen al objetivo fundamental. Algunos autores los consideran los **principios fundamentales** del modelo de juego (@sec-tema2).
+
+| Ataque | Defensa |
+|:-------|:--------|
+| **1. Construir situaciones de ataque**: desde el saque o la participación del portero con la primera línea, superar la primera línea defensiva rival. | **1. Evitar la construcción de situaciones de ataque**: impedir que el inicio de juego rival supere nuestra primera línea, presionando o dificultando que el balón llegue a zonas avanzadas. |
+| **2. Construir situaciones de finalización**: crear, mediante conexiones en zonas avanzadas, desequilibrios que acerquen al equipo al área. | **2. Evitar la construcción de situaciones de finalización**: cortar las conexiones del rival en zonas avanzadas que busquen desequilibrios cerca de nuestra área. |
+| **3. Finalizar en situaciones favorables**: aprovechar los desequilibrios cercanos al área para conseguir las mejores ocasiones de gol. | **3. Evitar la finalización en situaciones favorables**: impedir la penetración en el área y dificultar el remate. |
+
+: Objetivos secuenciales del juego. {#tbl-osj}
+
+### Fases estáticas: las acciones a balón parado
+
+Las **acciones a balón parado (ABP)** son el conjunto de acciones que reanudan el juego después de una interrupción reglamentaria. Pueden entenderse como una quinta fase del juego, externa al ciclo de las cuatro fases vistas anteriormente. Su peso en el juego es cada vez mayor: las ABP ofensivas aparecen con más frecuencia como elemento desequilibrante y pueden decidir el resultado entre equipos de nivel similar. Por eso, deben formar parte de la organización táctica del equipo, definiendo para cada una:
+
+- **El tipo**: ofensiva o defensiva.
+- **El procedimiento de actuación**: los comportamientos fundamentales que hay que aplicar.
+- **Los protagonistas**: ejecutores, rematadores, defensores, etc.
+
+Dentro de esta fase encontramos las faltas directas e indirectas, los córners, los saques de banda y el saque de centro. Las desarrollaremos en el @sec-tema4.
+
+::: {.callout-tip title="Saque de puerta"}
+
+Aunque, en sentido estricto, el saque de puerta es una ABP, lo habitual es tratarlo dentro de las fases de ataque y defensa: es el inicio de la salida de balón para un equipo y el inicio de la presión para el otro.
+
+:::
+
+## Estilo de juego y modelo de juego
+
+### Un problema de definición
+
+"Estilo de juego" y "modelo de juego" son dos de los términos más usados en el fútbol actual, tanto por entrenadores y analistas como en la investigación. Sin embargo, el consenso sobre la definición de cada uno de ellos es limitado:
+
+- El **modelo de juego** se suele malinterpretar. Es frecuente que se confunda con el sistema de juego, y varias investigaciones utilizan el sistema como variable principal cuando en realidad quieren hablar del modelo.
+- Del **estilo de juego** tampoco existe una definición aceptada, a pesar de lo extendido que está el término. La literatura no siempre ofrece definiciones claras ni coherentes de cada estilo.
+- Ambos conceptos **se usan a menudo como sinónimos**, en la literatura y en la práctica profesional, lo que les resta claridad y utilidad para el análisis.
+
+Antes de definirlos, conviene separarlos del **sistema de juego**: la distribución inicial de los jugadores en el campo, que permite repartirlos en posiciones y facilita la organización posicional del equipo (por ejemplo, 1-4-3-3). El sistema es una estructura de partida, no una forma de jugar, y se engloba dentro del propio modelo de juego (@sec-tema2).
+
+### Definiciones de estilo de juego
+
+Las definiciones de estilo de juego son, en general, muy difusas. Ciertos autores lo definen como **el conjunto de comportamientos generales de un equipo para conseguir los objetivos ofensivos y defensivos** durante el juego, mientras que otros lo definen como los **patrones generales de comportamiento que se observan en distintos equipos**. Según esta última definición, un patrón solo forma parte de un estilo si es común a varios equipos; si es exclusivo de uno, forma parte de su modelo de juego.
+
+
+### Definiciones de modelo de juego
+
+A continuación veremos diversas definiciones de modelo de juego:
+
+| Autor | El modelo de juego es... | Rasgo que destaca |
+|:------|:-------------------------|:------------------|
+| Oliveira (2004) | Una idea o conjetura de juego formada por principios, subprincipios, subprincipios de los subprincipios, etc., para cada momento del juego, que se articulan entre sí y dan al equipo una organización funcional propia. | Organización e identidad |
+| Portolés (2007); Mourinho (2014) | Lo que identifica a un equipo: los principios prioritarios que le dan un cierto ADN. | Identidad |
+| Amieiro (2005); Tamarit (2010) | La organización que muestra un equipo en cada momento del juego, de forma regular. | Regularidad |
+| Cano (2012) | La organización de las tendencias que surgen de la interacción de las capacidades de quienes juegan. | Los jugadores |
+| Carvalhal (2001); Garganta (2016) | Las coordenadas o el mapa que guía el camino hacia el máximo nivel de juego. | Guía |
+| Frade (1985) | Algo que debe estar siempre en entredicho, construido en función del futuro. | Flexibilidad |
+| Seirul·lo (1998) | La estructura formal que adopta el equipo a través de las interacciones entre sus jugadores, manifestándose en un comportamiento singular y autónomo. | Estructura y singularidad |
+
+: Definiciones de modelo de juego (varias citadas en Martín-Barrero y Martínez-Cabrera, 2019). {#tbl-defs-mj}
+
+A partir de ellas, podemos concluir que el modelo de juego reúne varias características: organización, identidad, interacción entre jugadores, perdurabilidad en el tiempo, función de guía, creatividad, flexibilidad y contextualización. Además, lo diseña y construye el entrenador, pero su protagonista es el jugador.
+
+Así pues, el modelo de juego es **la aplicación concreta, propia de cada equipo y dependiente del contexto, de unas tendencias de comportamiento más generales**.
+
+
+::: {.callout-tip title="Para la reflexión: la metáfora de la ropa"}
+
+Uno de los analistas entrevistados por Martín-Castellanos et al. (2026) compara el estilo con la manera de vestir de cada persona: clásico, informal, deportivo. El modelo serían las elecciones concretas dentro de ese estilo: con corbata o sin ella, vaqueros o pantalón de vestir.
+
+:::
+
+### ¿Son equiparables?
+
+Al comparar las definiciones de los distintos autores, los dos conceptos se solapan en dos puntos:
+
+1. **La identidad se atribuye a los dos.** Para unos autores, la identidad es el rasgo central del modelo de juego; para otros, es el estilo de juego el que "otorga identidad" al equipo.
+2. **La jerarquía entre ellos se invierte.** Para unos autores, el estilo es uno de los elementos que forman parte del modelo de juego; para otros es al revés: el estilo es la categoría general y el modelo es la forma en que cada equipo lo concreta.
+
+El criterio que más ayuda a diferenciarlos es el **nivel de generalidad**:
+
+| | Estilo de juego | Modelo de juego |
+|:--|:----------------|:----------------|
+| **Alcance** | General: común a varios equipos | Particular: propio de un equipo |
+| **Nivel de concreción** | Tendencias de comportamiento (por ejemplo, juego directo) | Principios, subprincipios y patrones concretos para cada fase del juego |
+| **Pregunta a la que responde** | ¿A qué tipo de equipo se parece? | ¿Cómo juega exactamente este equipo? |
+| **Origen** | Se reconoce desde fuera, comparando equipos | Lo diseña el entrenador para su equipo |
+
+: Criterios para diferenciar estilo y modelo de juego. {#tbl-estilo-modelo}
+
+Con este criterio, **dos equipos pueden compartir estilo** (por ejemplo, combinativo) **y tener modelos de juego muy distintos.**
+
+### ¿Uno condiciona al otro?
+
+Podemos ver dos enfoques contrapuestos:
+
+- **Del modelo al estilo.** El estilo es una decisión que se toma al diseñar el modelo de juego, y ese diseño parte de la plantilla: las características de los jugadores son el primer elemento que da sentido a todo lo demás. El estilo del equipo se deduce precisamente al analizar su modelo de juego.
+- **Del estilo al modelo.** Los estilos son tendencias generales que cada equipo aplica a través de su modelo de juego. El estilo marcaría el marco, y el modelo, su concreción.
+
+En todo caso, los dos están condicionados por los mismos factores:
+
+- **El entrenador y su idea de juego.** Es el responsable de establecer los principios de juego y la forma de entender el deporte.
+- **Los jugadores.** Su perfil técnico, táctico y físico hace posibles unos estilos e impide otros. 
+- **El nivel de la competición.** Los equipos de la parte alta de la clasificación tienden a imponer su identidad; los de la parte baja, a adaptarse más al rival.
+- **El rival.** Un equipo puede acabar dominando la posesión no porque ese sea su estilo, sino porque el rival le cede el balón y espera atrás. El estilo que se observa en un partido no siempre es el que el equipo pretende.
+- **El contexto**: la cultura y la historia del club o del país, y si se juega en casa o fuera.
+
+Esto lleva a una idea clara: la contraposición entre **identidad y adaptación**, planteada como un continuo entre **estilos rígidos**, que se mantienen sea cual sea el rival, y **estilos fluidos**, que se adaptan a cada partido y ocupan posiciones intermedias entre las categorías clásicas.
+
+### ¿Qué estilos se pueden identificar?
+
+No hay acuerdo sobre cuántos estilos existen. El número depende de quién los clasifique y de cómo.
+
+**Clasificaciones de la literatura.**
+
+- **Estilos ofensivos**: juego directo, juego de posesión y contraataque.
+- **Estilos defensivos**: presión alta y presión baja, que puede ser individual, zonal o mixta.
+
+**La clasificación de los entrenadores.** En el trabajo de Fernández-Navarro (2018), los entrenadores profesionales llegaron a reconocer **14 estilos**: juego directo, posesión, centros, juego interior, juego por bandas, juego vertical, presión alta, bloque medio, repliegue, marcaje individual, presión tras pérdida, contraataque, ataque rápido tras recuperación y balón parado.
+
+**La clasificación de los analistas.** Los analistas entrevistados por Martín-Castellanos et al. (2026) simplifican mucho más:
+
+| Estilo | Rasgos principales |
+|:-------|:-------------------|
+| **Directo** | Progresión rápida y vertical, pases largos, duelos aéreos y disputa de segundas jugadas. Busca llegar cuanto antes al campo rival saltándose la construcción. |
+| **Combinativo** (asociativo o de posesión) | Inicio desde atrás, control del balón y progresión con pases cortos y movimientos coordinados. Busca desordenar al rival y superar sus líneas poco a poco. |
+| **De transiciones** | Defensa compacta en bloque medio o bajo para atraer al rival y, tras recuperar, progresión vertical y rápida hacia el espacio a su espalda. Es un estilo reactivo, a diferencia de los otros dos. |
+
+: Estilos ofensivos identificados por los analistas profesionales (Martín-Castellanos et al., 2026). {#tbl-estilos}
+
+En defensa, los analistas no describen estilos tan definidos: se limitan sobre todo a la **altura del bloque** (alto, medio o bajo).
+
+Las diferencias entre clasificaciones tienen varias causas:
+
+- **Categorías que se solapan.** En las clasificaciones más detalladas, algunas categorías se superponen, lo que dificulta identificarlas en la práctica.
+- **Límites de los métodos cuantitativos.** Los estudios que identifican estilos con técnicas como el análisis de componentes principales o el *clustering* dependen de las variables que incluyen y pueden ser poco aplicables en contextos reales.
+- **Atención desigual a las fases.** Durante mucho tiempo, los estudios se han centrado en la fase ofensiva y han prestado menos atención a la defensiva.
+
+
+::: {.callout-tip title="Estilos de juego"}
+
+De cara al estudio de la asignatura, distinguiremos los siguientes estilos de juego:
+
+| Estilos en ataque | Estilos en defensa |
+|:-------|:-------|
+| **Directo** | **Presión en bloque alto** |
+| **Combinativo** (asociativo o de posesión) | **Contención en bloque medio** |
+| **Contraataque** | **Defensa en bloque bajo** |
+| | **Presión tras pérdida** |
+
+:::
+
+## Lo que tienes que saber {.unnumbered}
+
+::: {.callout-important title="Imprescindible del tema"}
+
+1. **El juego es un ciclo de cuatro fases**: ataque, transición defensiva, defensa y transición ofensiva. Se definen por quién tiene el balón y en qué momento. Se separan para analizar y entrenar, pero el juego se entiende como un todo.
+2. **Las acciones a balón parado** son las fases estáticas del juego: una quinta fase, fuera del ciclo, que reanuda el juego tras una interrupción reglamentaria.
+3. **Los objetivos secuenciales del juego** ordenan cada fase: construir situaciones de ataque, construir situaciones de finalización y finalizar (y sus equivalentes en defensa).
+4. **El sistema de juego no es el modelo**: el sistema es la disposición inicial de los jugadores; el modelo, la forma de jugar. El sistema forma parte del modelo.
+5. **No hay consenso** en las definiciones de estilo y modelo de juego, y a menudo se usan como sinónimos.
+6. **Estilo y modelo se diferencian por su nivel de generalidad**: el estilo es general y común a varios equipos; el modelo es la concreción propia de un equipo, adaptada a sus jugadores y su contexto. Dos equipos pueden compartir estilo y tener modelos muy distintos.
+7. **Los dos están condicionados por los mismos factores**: el entrenador, los jugadores, el nivel de la competición, el rival y el contexto.
+8. **Identidad frente a adaptación**: los estilos se sitúan en un continuo entre rígidos (se mantienen ante cualquier rival) y fluidos (se adaptan a cada partido).
+9. **Estilos que usaremos en la asignatura**: en ataque, directo, combinativo y contraataque; en defensa, presión en bloque alto, contención en bloque medio, defensa en bloque bajo y presión tras pérdida.
+
+:::

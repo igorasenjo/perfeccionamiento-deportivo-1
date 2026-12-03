@@ -1,0 +1,41 @@
+project:
+  type: book
+  output-dir: docs          # GitHub Pages publica desde la carpeta /docs
+
+lang: es
+language:
+  crossref-ch-prefix: "Tema"   # @sec-tema1 se muestra como "Tema 1"
+  title-block-published: "Última actualización"
+
+book:
+  title: "Perfeccionamiento Deportivo I"
+  subtitle: "Fútbol · Universidad Camilo José Cela"
+  date: last-modified           # fecha de la última modificación del archivo
+  date-format: "D [de] MMMM [de] YYYY"
+  search: true
+  page-navigation: true
+  chapters:
+    - index.qmd
+    - tema-01.qmd
+    - tema-02.qmd
+    - tema-03.qmd
+    - tema-04.qmd
+    - referencias.qmd
+
+# bibliography: referencias.bib
+
+format:
+  html:
+    theme: cosmo
+    css: ucjc.css
+    title-block-banner: true
+    toc: true
+    toc-location: right
+    toc-title: "En este tema"
+    toc-depth: 3
+    number-sections: true
+    number-depth: 3
+    smooth-scroll: true
+    link-external-newwindow: true
+    link-external-icon: true
+    include-after-body: pdf-boton.html

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200" font-family="Helvetica, Arial, sans-serif">
+<path d="M10 20 H230 L260 100 L230 180 H10 Z" fill="#5E1531" stroke="#851F46" stroke-width="0"/>
+<text x="130.0" y="78" font-size="20" fill="#fff" font-weight="bold" text-anchor="middle" >MOMENTO</text>
+<text x="130.0" y="110" font-size="17" fill="#fff" font-weight="normal" text-anchor="middle" >Ataque organizado</text>
+<path d="M252 20 H472 L502 100 L472 180 H252 L282 100 Z" fill="#851F46" stroke="#851F46" stroke-width="0"/>
+<text x="385.0" y="78" font-size="20" fill="#fff" font-weight="bold" text-anchor="middle" >PRINCIPIO</text>
+<text x="385.0" y="110" font-size="17" fill="#fff" font-weight="normal" text-anchor="middle" >Progresar por dentro</text>
+<path d="M494 20 H714 L744 100 L714 180 H494 L524 100 Z" fill="#B5577A" stroke="#851F46" stroke-width="0"/>
+<text x="627.0" y="78" font-size="20" fill="#fff" font-weight="bold" text-anchor="middle" >SUBPRINCIPIO</text>
+<text x="627.0" y="110" font-size="17" fill="#fff" font-weight="normal" text-anchor="middle" >Superioridad</text>
+<text x="627.0" y="134" font-size="17" fill="#fff" font-weight="normal" text-anchor="middle" >entre líneas</text>
+<path d="M736 20 H956 L986 100 L956 180 H736 L766 100 Z" fill="#F4E8ED" stroke="#851F46" stroke-width="2"/>
+<text x="869.0" y="78" font-size="20" fill="#5E1531" font-weight="bold" text-anchor="middle" >TAREA</text>
+<text x="869.0" y="110" font-size="16" fill="#5E1531" font-weight="normal" text-anchor="middle" >Juego de posición con</text>
+<text x="869.0" y="134" font-size="16" fill="#5E1531" font-weight="normal" text-anchor="middle" >zona central de recepción</text>
+</svg>
