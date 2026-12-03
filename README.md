@@ -2,7 +2,7 @@
 
 Apuntes de la asignatura **Perfeccionamiento Deportivo I**, aplicada al fútbol, de la Universidad Camilo José Cela (UCJC).
 
-**📖 Leer los apuntes:** https://TU-USUARIO.github.io/perfeccionamiento-deportivo-1/
+**📖 Leer los apuntes:** https://igorasenjo.github.io/perfeccionamiento-deportivo-1/
 
 ## Contenidos
 
