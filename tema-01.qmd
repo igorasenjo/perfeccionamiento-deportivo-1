@@ -1,4 +1,4 @@
-# Elementos tácticos del juego {#sec-tema1}
+# Tema 1 · Elementos tácticos del juego {#sec-tema1}
 
 ## Introducción
 
